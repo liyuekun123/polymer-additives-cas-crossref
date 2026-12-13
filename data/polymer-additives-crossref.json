@@ -1,0 +1,2391 @@
+{
+  "schema_version": "1.0",
+  "updated_date": "2026-12-13",
+  "publisher": {
+    "name": "Qingdao Lanjing Chemical Co., Ltd.",
+    "name_zh": "青岛澜晶化学有限公司",
+    "brand": "Lanjing Chemical",
+    "website": "https://lanjingchemical.com/",
+    "official_email_domain": "lanjingchemical.com",
+    "email": "info@lanjingchemical.com",
+    "team_emails": [
+      "info@lanjingchemical.com",
+      "alex@lanjingchemical.com",
+      "iris@lanjingchemical.com"
+    ],
+    "location": "Room 1003, Building 5, No. 225 Jiushui Road, Qingdao, 266001, Shandong, China",
+    "disambiguation": "Qingdao Lanjing Chemical Co., Ltd. (lanjingchemical.com) is an industrial polymer and rubber additives supplier in Qingdao, Shandong, China. It is unaffiliated with polypropylene/textile yarn manufacturers (e.g., Guangzhou Lanjing Chemical Fiber) or mold-release chemical firms carrying similar names.",
+    "official_profiles": [
+      "https://www.linkedin.com/company/lanjing-chemical/",
+      "https://lanjingchemical.guidechem.com/",
+      "https://www.made-in-china.com/showroom/lanjingchemical"
+    ],
+    "eu_reach_note": "For European inquiries, EU REACH coverage availability is confirmed during quotation; specific manufacturer, Only Representative (OR) and registration details are supplied as qualification or orders progress."
+  },
+  "disclaimer": "Commercial trade names (e.g., Irganox, Irgafos, Tinuvin, Chimassorb, Songnox, Saytex, Exolit, Melapur, Millad, Uvitex) are trademarks of their respective owners and are listed strictly for technical CAS cross-reference lookup. Always verify grade-specific TDS/COA and conduct controlled compound trials.",
+  "tools": [
+    {
+      "name": "Polymer Additive Engineering Tools Hub",
+      "url": "https://lanjingchemical.com/tools/"
+    },
+    {
+      "name": "Brand-to-CAS Cross-Reference & Equivalent Lookup",
+      "url": "https://lanjingchemical.com/tools/grade-cross-reference/"
+    },
+    {
+      "name": "EU UV-328 & DBDPE Regulatory Transition Screener",
+      "url": "https://lanjingchemical.com/tools/regulatory-screener/"
+    },
+    {
+      "name": "Polymer Stabilizer & Flame Retardant Synergy Selector",
+      "url": "https://lanjingchemical.com/tools/polymer-stabilizer-selector/"
+    },
+    {
+      "name": "Additive Dosage, Annual Demand & Container Load Estimator",
+      "url": "https://lanjingchemical.com/tools/dosage-cost-calculator/"
+    },
+    {
+      "name": "Side-by-Side Polymer Additive Grade Comparison & PDF Sheet",
+      "url": "https://lanjingchemical.com/tools/grade-compare/"
+    }
+  ],
+  "counts": {
+    "verified_grades": 52,
+    "published_english_tds": 39,
+    "regulatory_candidates": 21,
+    "formulation_playbooks": 14
+  },
+  "grades": [
+    {
+      "grade": "AO-1010",
+      "cas": "6683-19-8",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Primary hindered phenolic antioxidant",
+      "market_references": [
+        "Irganox 1010 type",
+        "Songnox 1010 type",
+        "Evernox 10 type",
+        "Hostanox O 10 type"
+      ],
+      "typical_resins": [
+        "PP",
+        "PE",
+        "ABS",
+        "PA",
+        "PVC",
+        "Elastomers",
+        "Polyester"
+      ],
+      "coa_checkpoints": "Assay, melting range (110–125 °C), 425/500 nm transmittance, ash, physical form (powder/granules)",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-1010/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=AO-1010&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=AO-1010&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/polymer-additive-grade-cross-reference-guide/"
+    },
+    {
+      "grade": "AO-1076",
+      "cas": "2082-79-3",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Primary hindered phenolic antioxidant",
+      "market_references": [
+        "Irganox 1076 type",
+        "Songnox 1076 type",
+        "Evernox 76 type",
+        "Hostanox O 16 type"
+      ],
+      "typical_resins": [
+        "PE",
+        "PP",
+        "PS",
+        "ABS",
+        "PVC",
+        "PMMA",
+        "Elastomers"
+      ],
+      "coa_checkpoints": "Melting range (50–55 °C), 425/500 nm transmittance, volatiles, free-flowing granulation",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-1076/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=AO-1076&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=AO-1076&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/ao-1010-vs-ao-1076/"
+    },
+    {
+      "grade": "AO-168",
+      "cas": "31570-04-4",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Secondary phosphite antioxidant",
+      "market_references": [
+        "Irgafos 168 type",
+        "Songnox 1680 type",
+        "Everfos 168 type",
+        "Hostanox PAR 24 type"
+      ],
+      "typical_resins": [
+        "PP",
+        "PE",
+        "PVC",
+        "ABS",
+        "PS",
+        "PC",
+        "PA"
+      ],
+      "coa_checkpoints": "Free 2,4-DTBP (<=0.20%), acid value (<=0.30 mg KOH/g), melting range (183–187 °C), hydrolysis stability",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-168/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=AO-168&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=AO-168&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/ao-168-tds-specifications-hydrolysis-and-processing-guide/"
+    },
+    {
+      "grade": "AO-1330",
+      "cas": "1709-70-2",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Multi-functional hindered phenolic antioxidant",
+      "market_references": [
+        "Irganox 1330 type",
+        "Ethanox 330 type",
+        "Songnox 1330 type"
+      ],
+      "typical_resins": [
+        "PP",
+        "PE",
+        "HDPE Pipe",
+        "Elastomers",
+        "PA",
+        "PU"
+      ],
+      "coa_checkpoints": "High extraction resistance, melting range (240–245 °C), assay, low color contribution",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-1330/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=AO-1330&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=AO-1330&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/polymer-additive-grade-cross-reference-guide/"
+    },
+    {
+      "grade": "AO-626",
+      "cas": "26741-53-7",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Diphosphite secondary antioxidant",
+      "market_references": [
+        "Ultranox 626 type",
+        "Songnox 6260 type",
+        "Doverphos S-680 type"
+      ],
+      "typical_resins": [
+        "PE",
+        "PP",
+        "PC",
+        "PA",
+        "ABS",
+        "PS"
+      ],
+      "coa_checkpoints": "Acid value, moisture-barrier packaging, melting range (160–175 °C), phosphorus content",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-626/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=AO-626&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=AO-626&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/polymer-additive-grade-cross-reference-guide/"
+    },
+    {
+      "grade": "AO-1024",
+      "cas": "32687-78-8",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Phenolic antioxidant & metal deactivator",
+      "market_references": [
+        "Irganox MD 1024 type",
+        "Songnox 1024 type",
+        "Lowinox MD24 type"
+      ],
+      "typical_resins": [
+        "XLPE",
+        "PP",
+        "PE",
+        "Cable"
+      ],
+      "coa_checkpoints": "Copper-contact aging stability, melting range (221–232 °C), volatiles, ash",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-1024/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=AO-1024&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=AO-1024&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "AO-1098",
+      "cas": "23128-74-7",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Amide-linked hindered phenolic antioxidant",
+      "market_references": [
+        "Irganox 1098 type",
+        "Songnox 1098 type",
+        "Lowinox HD98 type"
+      ],
+      "typical_resins": [
+        "PA",
+        "POM",
+        "PU",
+        "Polyester",
+        "Elastomers"
+      ],
+      "coa_checkpoints": "Non-discoloring PA heat aging, melting range (156–162 °C), assay, volatiles",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-1098/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=AO-1098&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=AO-1098&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "AO-3114",
+      "cas": "27676-62-6",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Isocyanurate hindered phenolic antioxidant",
+      "market_references": [
+        "Irganox 3114 type",
+        "Songnox 3114 type",
+        "Ethanox 314 type"
+      ],
+      "typical_resins": [
+        "PP",
+        "PE",
+        "PU",
+        "PVC",
+        "Polyester",
+        "Elastomers"
+      ],
+      "coa_checkpoints": "Low gas-fading behavior, melting range (218–223 °C), transmittance, ash",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-3114/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "AO-DSTDP",
+      "cas": "693-36-7",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Thioester secondary antioxidant (synergist)",
+      "market_references": [
+        "Irganox PS 802 type",
+        "DSTDP",
+        "Songnox DSTDP type"
+      ],
+      "typical_resins": [
+        "PP",
+        "PE",
+        "ABS",
+        "PA"
+      ],
+      "coa_checkpoints": "Long-term thermal aging synergy with phenolic AO, odor profile, melting range (63.5–68.5 °C)",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-dstdp/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "AO-B215",
+      "cas": "31570-04-4, 6683-19-8",
+      "family_slug": "blends",
+      "family_label": "Antioxidant Blends",
+      "chemistry_class": "Phosphite / phenolic antioxidant blend (2:1 type)",
+      "market_references": [
+        "Irganox B 215 type",
+        "Songnox 21B type",
+        "AO-168 + AO-1010 blend"
+      ],
+      "typical_resins": [
+        "PP",
+        "PE",
+        "Polyolefins",
+        "ABS",
+        "PA"
+      ],
+      "coa_checkpoints": "Confirm exact AO-168 / AO-1010 blend ratio tolerance, granulation dust level, transmittance",
+      "product_url": "https://lanjingchemical.com/products/blends/ao-b215/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": "https://lanjingchemical.com/insights/polymer-additive-grade-cross-reference-guide/"
+    },
+    {
+      "grade": "AO-B900",
+      "cas": "31570-04-4, 2082-79-3",
+      "family_slug": "blends",
+      "family_label": "Antioxidant Blends",
+      "chemistry_class": "Phosphite / phenolic antioxidant blend (4:1 type)",
+      "market_references": [
+        "Irganox B 900 type",
+        "Songnox 90B type",
+        "AO-168 + AO-1076 blend"
+      ],
+      "typical_resins": [
+        "PE",
+        "PP",
+        "Elastomers",
+        "Coatings"
+      ],
+      "coa_checkpoints": "Confirm exact AO-168 / AO-1076 ratio, pellet/powder feeding stability, acid value",
+      "product_url": "https://lanjingchemical.com/products/blends/ao-b900/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "UV-531",
+      "cas": "1843-05-6",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Benzophenone UV absorber (BP-12)",
+      "market_references": [
+        "Chimassorb 81 type",
+        "Cyasorb UV-531 type",
+        "Songsorb 8100 type",
+        "BP-12"
+      ],
+      "typical_resins": [
+        "PE",
+        "PP",
+        "EVA",
+        "PVC",
+        "Agro-Film",
+        "Elastomers"
+      ],
+      "coa_checkpoints": "Melting range (47–50 °C), assay, 450/500 nm transmittance, volatiles, synergy with HALS",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-531/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=UV-531&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=UV-531&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/uv-328-and-dbdpe-regulatory-transition-guide/"
+    },
+    {
+      "grade": "UV-234",
+      "cas": "70321-86-7",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "High-MW benzotriazole UV absorber",
+      "market_references": [
+        "Tinuvin 234 type",
+        "Songsorb 2340 type",
+        "Eversorb 76 type"
+      ],
+      "typical_resins": [
+        "PC",
+        "PA",
+        "POM",
+        "PET",
+        "PBT",
+        "PMMA",
+        "Coatings"
+      ],
+      "coa_checkpoints": "Low volatility at high extrusion temp, melting range (137–141 °C), transmittance, volatiles",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-234/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=UV-234&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=UV-234&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/uv-328-and-dbdpe-regulatory-transition-guide/"
+    },
+    {
+      "grade": "UV-329",
+      "cas": "3147-75-9",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Benzotriazole UV absorber",
+      "market_references": [
+        "Tinuvin 329 type",
+        "Cyasorb UV-5411 type",
+        "Songsorb 3290 type"
+      ],
+      "typical_resins": [
+        "PC",
+        "PMMA",
+        "PVB",
+        "PC/ABS",
+        "POM",
+        "PVC"
+      ],
+      "coa_checkpoints": "Melting range (102–108 °C), low initial yellowing, transmittance at 460/500 nm",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-329/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=UV-329&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=UV-329&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/uv-328-and-dbdpe-regulatory-transition-guide/"
+    },
+    {
+      "grade": "UV-326",
+      "cas": "3896-11-5",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Chlorinated benzotriazole UV absorber",
+      "market_references": [
+        "Tinuvin 326 type",
+        "Songsorb 3260 type",
+        "Eversorb 73 type"
+      ],
+      "typical_resins": [
+        "PP",
+        "PE",
+        "PVC",
+        "PU",
+        "Unsaturated Polyester",
+        "Coatings"
+      ],
+      "coa_checkpoints": "Low metal-ion sensitivity, melting range (138–142 °C), transmittance, volatiles",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-326/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=UV-326&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=UV-326&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "UV-312",
+      "cas": "23949-66-8",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Oxalanilide UV absorber",
+      "market_references": [
+        "Sanduvor VSU type",
+        "Tinuvin 312 type",
+        "Hostavin VSU type"
+      ],
+      "typical_resins": [
+        "PVC",
+        "PA",
+        "PET",
+        "PMMA",
+        "Coatings",
+        "Polyester"
+      ],
+      "coa_checkpoints": "No color shift with basic stabilizers/optical brighteners, melting range (123–127 °C), UV-B absorption",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-312/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=UV-312&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=UV-312&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "UV-3039",
+      "cas": "6197-30-4",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Liquid cyanoacrylate UV absorber (Octocrylene)",
+      "market_references": [
+        "Uvinul 3039 type",
+        "Octocrylene",
+        "Eversorb 40 type"
+      ],
+      "typical_resins": [
+        "PVC",
+        "PU",
+        "Coatings",
+        "Adhesives",
+        "Acrylic"
+      ],
+      "coa_checkpoints": "Liquid dosing ease, Gardner color, assay, compatibility with polar resins and coatings",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-3039/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=UV-3039&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=UV-3039&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "UV-1084",
+      "cas": "14516-71-3",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Nickel quencher UV stabilizer",
+      "market_references": [
+        "Cyasorb UV-1084 type",
+        "Songsorb 1084 type",
+        "UV-1084"
+      ],
+      "typical_resins": [
+        "PE",
+        "PP",
+        "Agro-Film",
+        "Tape"
+      ],
+      "coa_checkpoints": "Pesticide/acid resistance in agricultural film, nickel content, greenish tint check",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-1084/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=UV-1084&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=UV-1084&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "UV-P",
+      "cas": "2440-22-4",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Benzotriazole UV absorber",
+      "market_references": [
+        "Tinuvin P type",
+        "Songsorb 1000 type",
+        "Eversorb 71 type"
+      ],
+      "typical_resins": [
+        "PVC",
+        "ABS",
+        "PS",
+        "PU",
+        "Polyester"
+      ],
+      "coa_checkpoints": "Melting range (128–132 °C), assay, volatiles, avoid high-temp extrusion volatility loss",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-p/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=UV-P&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=UV-P&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "UV-1577",
+      "cas": "147315-50-2",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Hydroxyphenyl triazine UV absorber",
+      "market_references": [
+        "Tinuvin 1577 type",
+        "Cyasorb UV-1164 alternative",
+        "Songsorb CS 1577 type"
+      ],
+      "typical_resins": [
+        "PC",
+        "PC/ABS",
+        "PET",
+        "PBT",
+        "PA",
+        "PMMA"
+      ],
+      "coa_checkpoints": "Very low volatility for polycarbonate/polyester extrusion, melting range (147–151 °C), transmittance",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-1577/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "UV-1130",
+      "cas": "104810-48-2; 104810-47-1; 25322-68-3",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Liquid benzotriazole UV absorber for coatings",
+      "market_references": [
+        "Tinuvin 1130 type",
+        "Songsorb CS 1130 type",
+        "Eversorb 80 type"
+      ],
+      "typical_resins": [
+        "Coatings",
+        "PU",
+        "Acrylic",
+        "Automotive Coating"
+      ],
+      "coa_checkpoints": "Viscosity, color (Gardner), solvent/waterborne compatibility, synergy with HALS-292/HALS-123",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-1130/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "HALS-770",
+      "cas": "52829-07-9",
+      "family_slug": "hals",
+      "family_label": "HALS & NOR-HALS",
+      "chemistry_class": "Low-MW hindered amine light stabilizer",
+      "market_references": [
+        "Tinuvin 770 type",
+        "Songlight 7700 type",
+        "Sabostab UV 70 type"
+      ],
+      "typical_resins": [
+        "PP",
+        "ABS",
+        "ASA",
+        "EPDM",
+        "TPO",
+        "PS"
+      ],
+      "coa_checkpoints": "Thick-section weathering efficiency, melting range (81–85 °C), basicity interaction check",
+      "product_url": "https://lanjingchemical.com/products/hals/hals-770/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=HALS-770&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=HALS-770&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/nor-hals-123-vs-hals-770-944-622-tds-guide/"
+    },
+    {
+      "grade": "HALS-944",
+      "cas": "70624-18-9 / 71878-19-8",
+      "family_slug": "hals",
+      "family_label": "HALS & NOR-HALS",
+      "chemistry_class": "High-MW oligomeric HALS",
+      "market_references": [
+        "Chimassorb 944 type",
+        "Songlight 9440 type",
+        "Sabostab UV 94 type"
+      ],
+      "typical_resins": [
+        "PE",
+        "PP",
+        "EVA",
+        "POM",
+        "PU",
+        "PVC",
+        "Agro-Film"
+      ],
+      "coa_checkpoints": "Softening range (100–135 °C), transmittance, low migration in thin films and fibers",
+      "product_url": "https://lanjingchemical.com/products/hals/hals-944/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=HALS-944&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=HALS-944&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/nor-hals-123-vs-hals-770-944-622-tds-guide/"
+    },
+    {
+      "grade": "HALS-622",
+      "cas": "65447-77-0",
+      "family_slug": "hals",
+      "family_label": "HALS & NOR-HALS",
+      "chemistry_class": "Oligomeric HALS (low basicity)",
+      "market_references": [
+        "Tinuvin 622 type",
+        "Songlight 6220 type",
+        "Sabostab UV 62 type"
+      ],
+      "typical_resins": [
+        "PE",
+        "PP",
+        "PVC",
+        "Elastomers",
+        "Adhesives",
+        "Coatings"
+      ],
+      "coa_checkpoints": "Lower basicity than HALS-944, softening range (55–70 °C), volatiles, pigment compatibility",
+      "product_url": "https://lanjingchemical.com/products/hals/hals-622/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=HALS-622&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=HALS-622&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/nor-hals-123-vs-hals-770-944-622-tds-guide/"
+    },
+    {
+      "grade": "HALS-119",
+      "cas": "106990-43-6",
+      "family_slug": "hals",
+      "family_label": "HALS & NOR-HALS",
+      "chemistry_class": "High-MW tertiary amine HALS",
+      "market_references": [
+        "Chimassorb 119 type",
+        "Songlight 1190 type",
+        "Sabostab UV 119 type"
+      ],
+      "typical_resins": [
+        "PP",
+        "PE",
+        "PA",
+        "PET",
+        "POM",
+        "PVC",
+        "Agro-Film"
+      ],
+      "coa_checkpoints": "Low pigment interaction, melting range (130–145 °C), agro-film & tape performance",
+      "product_url": "https://lanjingchemical.com/products/hals/hals-119/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=HALS-119&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=HALS-119&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/nor-hals-123-vs-hals-770-944-622-tds-guide/"
+    },
+    {
+      "grade": "HALS-292",
+      "cas": "41556-26-7, 82919-37-7",
+      "family_slug": "hals",
+      "family_label": "HALS & NOR-HALS",
+      "chemistry_class": "Liquid hindered amine light stabilizer",
+      "market_references": [
+        "Tinuvin 292 type",
+        "Songlight 2920 type",
+        "Eversorb 93 type"
+      ],
+      "typical_resins": [
+        "Coatings",
+        "PU",
+        "Acrylic",
+        "Automotive Coating",
+        "Adhesives"
+      ],
+      "coa_checkpoints": "Liquid assay (bis + mono ratio), APHA color, synergy with liquid UV absorbers",
+      "product_url": "https://lanjingchemical.com/products/hals/hals-292/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=HALS-292&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=HALS-292&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "HALS-783",
+      "cas": "65447-77-0; 70624-18-9 / 71878-19-8",
+      "family_slug": "hals",
+      "family_label": "HALS & NOR-HALS",
+      "chemistry_class": "Synergistic high-MW HALS blend (622 + 944)",
+      "market_references": [
+        "Tinuvin 783 type",
+        "Songlight 7830 type",
+        "HALS 622/944 blend"
+      ],
+      "typical_resins": [
+        "PE",
+        "PP",
+        "Agro-Film",
+        "HDPE",
+        "LDPE",
+        "Masterbatch"
+      ],
+      "coa_checkpoints": "Softening range (50–140 °C), powder vs granule feeding, exact 622/944 balance",
+      "product_url": "https://lanjingchemical.com/products/hals/hals-783/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=HALS-783&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=HALS-783&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/hals-783-powder-softening-point-guide/"
+    },
+    {
+      "grade": "HALS-2020",
+      "cas": "192268-64-7",
+      "family_slug": "hals",
+      "family_label": "HALS & NOR-HALS",
+      "chemistry_class": "High-MW oligomeric HALS",
+      "market_references": [
+        "Chimassorb 2020 type",
+        "Songlight 2020 type",
+        "Sabostab UV 2020 type"
+      ],
+      "typical_resins": [
+        "PP",
+        "PE",
+        "PA",
+        "POM",
+        "PU",
+        "PVC"
+      ],
+      "coa_checkpoints": "High thermal stability & extraction resistance, softening range (120–150 °C), thin-film retention",
+      "product_url": "https://lanjingchemical.com/products/hals/hals-2020/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=HALS-2020&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=HALS-2020&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "HALS-123",
+      "cas": "129757-67-1",
+      "family_slug": "hals",
+      "family_label": "HALS & NOR-HALS",
+      "chemistry_class": "Low-basicity aminoether (N-OR) liquid HALS",
+      "market_references": [
+        "Tinuvin 123 type",
+        "NOR-HALS 123",
+        "Hostavin 3058 alternative"
+      ],
+      "typical_resins": [
+        "Coatings",
+        "PU",
+        "Acrylic",
+        "Acid-Catalyzed Coatings",
+        "Agro-Film"
+      ],
+      "coa_checkpoints": "Non-basic N-OR chemistry resists acid catalysts, halogenated FRs and sulfur pesticides",
+      "product_url": "https://lanjingchemical.com/products/hals/hals-123/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": "https://lanjingchemical.com/insights/nor-hals-123-vs-hals-770-944-622-tds-guide/"
+    },
+    {
+      "grade": "DBDPE",
+      "cas": "84852-53-9",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Brominated additive flame retardant (Decabromodiphenyl ethane)",
+      "market_references": [
+        "Saytex 8010 type",
+        "FR-1410 type",
+        "Firemaster 2100 type"
+      ],
+      "typical_resins": [
+        "HIPS",
+        "ABS",
+        "PP",
+        "PE",
+        "Cable",
+        "PBT",
+        "Elastomers"
+      ],
+      "coa_checkpoints": "Br content (>=81%), whiteness, particle size D50, verify destination EU REACH SVHC obligations",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/dbdpe/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=DBDPE&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=DBDPE&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/uv-328-and-dbdpe-regulatory-transition-guide/"
+    },
+    {
+      "grade": "FR-245",
+      "cas": "25713-60-4",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Brominated triazine flame retardant",
+      "market_references": [
+        "FR-245",
+        "Tris(tribromophenyl) cyanurate",
+        "TBPC"
+      ],
+      "typical_resins": [
+        "ABS",
+        "HIPS",
+        "PC/ABS"
+      ],
+      "coa_checkpoints": "UV & melt-flow balance in ABS/HIPS, Br content (~67%), melting range (225–235 °C), whiteness",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/fr-245/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=FR-245&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=FR-245&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/flame-retardants-abs-hips-dbdpe-fr245/"
+    },
+    {
+      "grade": "FR-370",
+      "cas": "19186-97-1",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Brominated neopentyl phosphate ester FR",
+      "market_references": [
+        "FR-370",
+        "TBNPA phosphate",
+        "Tris(tribromoneopentyl) phosphate"
+      ],
+      "typical_resins": [
+        "PP",
+        "HIPS",
+        "ABS"
+      ],
+      "coa_checkpoints": "Self-extinguishing UL 94 V-2/V-0 PP compounds with low ATO or non-ATO synergy, UV stability",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/fr-370/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=FR-370&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=FR-370&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "BT-93W",
+      "cas": "32588-76-4",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Brominated imide flame retardant (EBTBP)",
+      "market_references": [
+        "Saytex BT-93W type",
+        "EBTBP",
+        "Ethylene bis-tetrabromophthalimide"
+      ],
+      "typical_resins": [
+        "HIPS",
+        "PBT",
+        "PET",
+        "PC",
+        "PE",
+        "PP",
+        "Elastomers"
+      ],
+      "coa_checkpoints": "High thermal & UV stability, non-blooming, whiteness, Br content (~67%)",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/bt-93w/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=BT-93W&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=BT-93W&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "BDDP",
+      "cas": "21850-44-2",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Aliphatic/aromatic brominated flame retardant",
+      "market_references": [
+        "FR-720 type",
+        "Saytex HP-800 type",
+        "TBBA-bis(2,3-dibromopropyl ether)"
+      ],
+      "typical_resins": [
+        "PP",
+        "PE",
+        "PS",
+        "ABS"
+      ],
+      "coa_checkpoints": "UL 94 V-2 PP efficiency at low loading, melting range, Br content (~67%), thermal stability",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/bddp/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=BDDP&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=BDDP&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "BPS",
+      "cas": "88497-56-7",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Polymeric brominated polystyrene flame retardant",
+      "market_references": [
+        "Saytex HP-3010 type",
+        "Saytex HP-7010 type",
+        "Firemaster PBS-64 type"
+      ],
+      "typical_resins": [
+        "PBT",
+        "PET",
+        "PA",
+        "PA66"
+      ],
+      "coa_checkpoints": "High-temp engineering polymer compounding, non-blooming polymeric FR, Br content (~66–68%)",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/bps/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": "https://lanjingchemical.com/insights/uv-328-and-dbdpe-regulatory-transition-guide/"
+    },
+    {
+      "grade": "ADP",
+      "cas": "225789-38-8",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Halogen-free aluminum diethyl phosphinate FR",
+      "market_references": [
+        "Exolit OP 1230 type",
+        "Exolit OP 1240 type",
+        "ADP halogen-free FR"
+      ],
+      "typical_resins": [
+        "PA",
+        "PBT",
+        "PET",
+        "TPE",
+        "Thermoplastics"
+      ],
+      "coa_checkpoints": "Phosphorus content (23–24%), particle size D50, moisture, high decomposition temp (>350 °C)",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/adp/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=ADP&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=ADP&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/uv-328-and-dbdpe-regulatory-transition-guide/"
+    },
+    {
+      "grade": "APP",
+      "cas": "68333-79-9",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Halogen-free ammonium polyphosphate (Phase II)",
+      "market_references": [
+        "Exolit AP 422 type",
+        "APP Phase II",
+        "Intumescent FR"
+      ],
+      "typical_resins": [
+        "PP",
+        "PU",
+        "Epoxy",
+        "Coatings",
+        "Elastomers"
+      ],
+      "coa_checkpoints": "Degree of polymerization (n>1000), low water solubility, pH, P/N content for intumescent systems",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/app/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=APP&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=APP&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "BDP",
+      "cas": "5945-33-5",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Halogen-free liquid oligomeric phosphate ester FR",
+      "market_references": [
+        "Fyrolflex BDP type",
+        "CR-741 type",
+        "Bisphenol A bis(diphenyl phosphate)"
+      ],
+      "typical_resins": [
+        "PC/ABS",
+        "PPO/HIPS",
+        "PC",
+        "Engineering Plastics"
+      ],
+      "coa_checkpoints": "Acid value, viscosity, low volatility, TPP residual content, hydrolytic stability",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/bdp/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=BDP&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=BDP&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "MCA",
+      "cas": "37640-57-6",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Halogen-free melamine cyanurate FR",
+      "market_references": [
+        "Melapur MC type",
+        "Budit 315 type",
+        "Melamine Cyanurate"
+      ],
+      "typical_resins": [
+        "PA",
+        "PA6",
+        "PA66",
+        "PET",
+        "PBT",
+        "PU",
+        "Cable"
+      ],
+      "coa_checkpoints": "Unfilled PA6/PA66 UL 94 V-0 performance, particle size D50, moisture, free melamine/cyanuric acid",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/mca/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=MCA&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=MCA&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "MPP",
+      "cas": "218768-84-4",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Halogen-free melamine polyphosphate FR",
+      "market_references": [
+        "Melapur 200 type",
+        "Budit 3141 type",
+        "Melamine Polyphosphate"
+      ],
+      "typical_resins": [
+        "PA",
+        "PP",
+        "PE",
+        "PBT",
+        "Thermosets"
+      ],
+      "coa_checkpoints": "High thermal stability (>350 °C), synergy with ADP in glass-filled PA, P/N content, D50",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/mpp/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=MPP&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=MPP&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "TDCPP",
+      "cas": "13674-87-8",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Chlorinated phosphate ester liquid FR",
+      "market_references": [
+        "Fyrol FR-2 type",
+        "TDCP",
+        "Tris(1,3-dichloro-2-propyl) phosphate"
+      ],
+      "typical_resins": [
+        "PU",
+        "Epoxy",
+        "Unsaturated Polyester",
+        "Elastomers"
+      ],
+      "coa_checkpoints": "Acid value, water content, viscosity, check regional regulatory & SDS compliance requirements",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/tdcpp/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=TDCPP&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=TDCPP&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/tdcpp-flame-retardant-technical-sds-regulatory-guide/"
+    },
+    {
+      "grade": "ZHS",
+      "cas": "12027-96-2",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Halogen-free zinc hydroxystannate synergist & smoke suppressant",
+      "market_references": [
+        "Flamtard H type",
+        "ZHS",
+        "Zinc Hydroxystannate"
+      ],
+      "typical_resins": [
+        "PVC",
+        "Cable",
+        "Elastomers",
+        "PA",
+        "Unsaturated Polyester"
+      ],
+      "coa_checkpoints": "Smoke suppression & ATO replacement/synergy below 200 °C processing, particle size, Sn/Zn assay",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/zhs/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=ZHS&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=ZHS&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "ZS",
+      "cas": "12036-37-2",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Halogen-free anhydrous zinc stannate synergist & smoke suppressant",
+      "market_references": [
+        "Flamtard S type",
+        "ZS",
+        "Anhydrous Zinc Stannate"
+      ],
+      "typical_resins": [
+        "PA",
+        "PBT",
+        "PVC",
+        "Cable",
+        "Elastomers",
+        "Engineering Plastics"
+      ],
+      "coa_checkpoints": "High-temp (>200 °C) smoke suppressant & char promoter vs ZHS, Sn/Zn assay, low moisture",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/zs/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=ZS&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=ZS&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "DMDPB",
+      "cas": "1889-67-4",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Halogen-free C-C free-radical FR synergist",
+      "market_references": [
+        "Perkadox 30 type",
+        "CCDFB",
+        "2,3-Dimethyl-2,3-diphenylbutane"
+      ],
+      "typical_resins": [
+        "EPS/XPS",
+        "PS",
+        "PP",
+        "PC"
+      ],
+      "coa_checkpoints": "Non-peroxide C-C initiator & FR synergist reducing brominated FR dosage, melting range (116–120 °C)",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/dmdpb/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": "https://lanjingchemical.com/insights/dmdpb-flame-retardant-synergist-guide/"
+    },
+    {
+      "grade": "BR-SBS",
+      "cas": "1195978-93-8",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Polymeric brominated styrene-butadiene copolymer FR",
+      "market_references": [
+        "Emerald Innovation 3000 type",
+        "Polymeric FR (HBCD replacement)",
+        "Brominated SBS"
+      ],
+      "typical_resins": [
+        "EPS/XPS",
+        "PS"
+      ],
+      "coa_checkpoints": "HBCD regulatory replacement in EPS/XPS foam, Br content (~65%), 5% TGA decomposition temp",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/br-sbs/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "HPCTP",
+      "cas": "1184-10-7",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Halogen-free cyclic phosphazene FR",
+      "market_references": [
+        "SPB-100 type",
+        "Rabitle FP-110 type",
+        "Hexaphenoxycyclotriphosphazene"
+      ],
+      "typical_resins": [
+        "PC",
+        "PC/ABS",
+        "PPO",
+        "PA",
+        "Epoxy"
+      ],
+      "coa_checkpoints": "Halogen-free high-temp P-N synergy, melting range (110–114 °C), low hydrolyzable chlorine",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/hpctp/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "NA21",
+      "cas": "151841-65-5",
+      "family_slug": "nucleating-agents",
+      "family_label": "Nucleating Agents",
+      "chemistry_class": "Organophosphate salt nucleating agent",
+      "market_references": [
+        "ADK STAB NA-21 type",
+        "NA-21",
+        "Aluminum hydroxybis[2,4,8,10-tetrakis...]"
+      ],
+      "typical_resins": [
+        "PP",
+        "Polyolefins"
+      ],
+      "coa_checkpoints": "Stiffness, HDT & cycle-time improvement in homo/copolymer PP, dispersion, ash/moisture",
+      "product_url": "https://lanjingchemical.com/products/nucleating-agents/na21/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": "https://lanjingchemical.com/insights/nucleating-and-clarifying-agents-na21-vs-3988/"
+    },
+    {
+      "grade": "3988",
+      "cas": "135861-56-2",
+      "family_slug": "nucleating-agents",
+      "family_label": "Nucleating Agents",
+      "chemistry_class": "Sorbitol-based clarifying agent (DMDBS)",
+      "market_references": [
+        "Millad 3988 type",
+        "DMDBS",
+        "3,4-Dimethylbenzylidene sorbitol"
+      ],
+      "typical_resins": [
+        "PP",
+        "Random Copolymer PP",
+        "LLDPE"
+      ],
+      "coa_checkpoints": "Ultra-low haze optical clarity in random PP, processing temp window, low odor/plate-out",
+      "product_url": "https://lanjingchemical.com/products/nucleating-agents/3988/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": "https://lanjingchemical.com/insights/nucleating-and-clarifying-agents-na21-vs-3988/"
+    },
+    {
+      "grade": "OB",
+      "cas": "7128-64-5",
+      "family_slug": "optical-brighteners",
+      "family_label": "Optical Brighteners",
+      "chemistry_class": "Benzoxazole optical brightener (FWA 184)",
+      "market_references": [
+        "Uvitex OB type",
+        "Benetex OB type",
+        "C.I. Fluorescent Brightener 184"
+      ],
+      "typical_resins": [
+        "PVC",
+        "PA",
+        "PC",
+        "PMMA",
+        "TPE",
+        "Coatings"
+      ],
+      "coa_checkpoints": "Melting range (196–203 °C), good weather fastness, dosage control to prevent yellowing",
+      "product_url": "https://lanjingchemical.com/products/optical-brighteners/ob/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=OB&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=OB&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "OB-1",
+      "cas": "1533-45-5",
+      "family_slug": "optical-brighteners",
+      "family_label": "Optical Brighteners",
+      "chemistry_class": "High-temperature benzoxazole optical brightener (FWA 393)",
+      "market_references": [
+        "Eastobrite OB-1 type",
+        "Uvitex OB-One type",
+        "C.I. Fluorescent Brightener 393"
+      ],
+      "typical_resins": [
+        "PET",
+        "PA",
+        "PP",
+        "ABS",
+        "PC",
+        "EVA"
+      ],
+      "coa_checkpoints": "High melting point (353–359 °C) for polyester/engineering extrusion, green vs yellow shade",
+      "product_url": "https://lanjingchemical.com/products/optical-brighteners/ob-1/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=OB-1&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=OB-1&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "KCB",
+      "cas": "5089-22-5",
+      "family_slug": "optical-brighteners",
+      "family_label": "Optical Brighteners",
+      "chemistry_class": "Benzoxazole optical brightener (FWA 367)",
+      "market_references": [
+        "Hostalux KCB type",
+        "C.I. Fluorescent Brightener 367",
+        "OB-KCB"
+      ],
+      "typical_resins": [
+        "EVA",
+        "PE",
+        "PP",
+        "PVC",
+        "PS",
+        "ABS"
+      ],
+      "coa_checkpoints": "Strong blue-violet whitening in EVA foam and polyolefin film, melting range (210–212 °C)",
+      "product_url": "https://lanjingchemical.com/products/optical-brighteners/kcb/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=KCB&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=KCB&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "FP-127",
+      "cas": "40470-68-6",
+      "family_slug": "optical-brighteners",
+      "family_label": "Optical Brighteners",
+      "chemistry_class": "Distyrylbiphenyl optical brightener (FWA 378)",
+      "market_references": [
+        "Uvitex FP type",
+        "C.I. Fluorescent Brightener 378",
+        "OB-FP127"
+      ],
+      "typical_resins": [
+        "PVC",
+        "PS",
+        "ABS",
+        "Coatings",
+        "Inks"
+      ],
+      "coa_checkpoints": "High solubility and whiteness in PVC/coatings/inks, melting range (219–221 °C)",
+      "product_url": "https://lanjingchemical.com/products/optical-brighteners/fp-127/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=FP-127&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=FP-127&mode=download",
+      "technical_guide_url": null
+    }
+  ],
+  "regulatory_tracks": [
+    {
+      "id": "uv-328",
+      "label": "UV-328 (CAS 25973-55-1)",
+      "badge": "EU POPs & Export Ban",
+      "summary": "EU POPs Annex I listing under Commission Delegated Regulation (EU) 2025/843 sets progressive unintentional trace contaminant thresholds (100 mg/kg from Aug 4, 2025; 10 mg/kg from Aug 4, 2027; 1 mg/kg from Aug 4, 2029), and Commission Delegated Regulation (EU) 2026/1278 adds UV-328 to EU export-prohibition rules from Oct 1, 2026.",
+      "guide_url": "https://lanjingchemical.com/insights/uv-328-and-dbdpe-regulatory-transition-guide/",
+      "official_references": [
+        {
+          "label": "EUR-Lex — Commission Delegated Regulation (EU) 2026/1278 (UV-328 export rules)",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1278"
+        },
+        {
+          "label": "EUR-Lex — Commission Delegated Regulation (EU) 2025/843 (UV-328 under EU POPs)",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0843"
+        }
+      ],
+      "candidates": [
+        {
+          "grade": "UV-234",
+          "resins": [
+            "transparent",
+            "engineering",
+            "coatings"
+          ],
+          "constraints": [
+            "high-temp"
+          ],
+          "role": "Primary UV-328 screening candidate for high-temperature engineering polymers",
+          "tradeoffs": "High molecular weight minimizes extrusion volatility; confirm accelerated weathering and yellowness index in finished parts."
+        },
+        {
+          "grade": "UV-329",
+          "resins": [
+            "transparent",
+            "engineering",
+            "pvc-cable"
+          ],
+          "constraints": [
+            "high-temp"
+          ],
+          "role": "Broad-spectrum benzotriazole UV screening option for PC, PMMA, PVB and PC/ABS",
+          "tradeoffs": "Good optical clarity and UV-A/B cut; test extrusion volatility above 280 °C against UV-234 or UV-1577."
+        },
+        {
+          "grade": "UV-531",
+          "resins": [
+            "polyolefins",
+            "pvc-cable",
+            "styrenics"
+          ],
+          "constraints": [],
+          "role": "Cost-effective benzophenone UV absorber for PE, PP, EVA and flexible PVC",
+          "tradeoffs": "Lower melting point (47–50 °C) suits polyolefin masterbatch; pair with HALS-783/944/622 for outdoor durability."
+        },
+        {
+          "grade": "UV-326",
+          "resins": [
+            "polyolefins",
+            "pvc-cable",
+            "coatings"
+          ],
+          "constraints": [
+            "acid-resistant"
+          ],
+          "role": "Benzotriazole UV absorber with low metal-ion sensitivity for polyolefins and coatings",
+          "tradeoffs": "Verify destination-market regulatory status of chlorinated benzotriazoles and run weathering trials."
+        },
+        {
+          "grade": "UV-312",
+          "resins": [
+            "pvc-cable",
+            "engineering",
+            "transparent",
+            "coatings"
+          ],
+          "constraints": [],
+          "role": "Non-benzotriazole oxalanilide UV absorber for PVC, PA, PMMA and coatings",
+          "tradeoffs": "Strong UV-B absorption with minimal interaction with basic stabilizers or optical brighteners; pair with HALS for full UV-A protection."
+        },
+        {
+          "grade": "UV-1577",
+          "resins": [
+            "transparent",
+            "engineering"
+          ],
+          "constraints": [
+            "high-temp"
+          ],
+          "role": "Non-benzotriazole triazine UV absorber for high-temp PC, PET and PBT",
+          "tradeoffs": "Exceptionally low volatility and high thermal stability; verify cost-performance loading in thin co-extruded cap layers."
+        },
+        {
+          "grade": "UV-1130",
+          "resins": [
+            "coatings"
+          ],
+          "constraints": [],
+          "role": "Liquid benzotriazole UV absorber for automotive and industrial coatings",
+          "tradeoffs": "Easy liquid incorporation; pair with HALS-292 or low-basicity HALS-123 for exterior topcoats."
+        },
+        {
+          "grade": "HALS-123",
+          "resins": [
+            "coatings",
+            "polyolefins"
+          ],
+          "constraints": [
+            "acid-resistant"
+          ],
+          "role": "Companion low-basicity NOR-HALS for acidic coatings, agro-films and FR packages",
+          "tradeoffs": "Prevents HALS deactivation by acid catalysts, pesticides or halogenated FRs; combine with a UV absorber for complete protection."
+        },
+        {
+          "grade": "HALS-783",
+          "resins": [
+            "polyolefins"
+          ],
+          "constraints": [],
+          "role": "Companion high-MW HALS blend (622 + 944) to boost polyolefin weathering after UV reformulation",
+          "tradeoffs": "Strong synergy with UV-531 in PE/PP films and thick sections; confirm powder vs granule handling."
+        }
+      ]
+    },
+    {
+      "id": "dbdpe",
+      "label": "DBDPE (CAS 84852-53-9)",
+      "badge": "ECHA REACH SVHC Scrutiny",
+      "summary": "ECHA REACH SVHC Candidate List obligations (Article 33 supply-chain communication and SCIP reporting where applicable) prompt compounders exporting to Europe to run parallel compliance documentation and alternative flame-retardant qualification.",
+      "guide_url": "https://lanjingchemical.com/insights/uv-328-and-dbdpe-regulatory-transition-guide/",
+      "official_references": [
+        {
+          "label": "ECHA — Candidate List of substances of very high concern (SVHC)",
+          "url": "https://echa.europa.eu/candidate-list-table"
+        }
+      ],
+      "candidates": [
+        {
+          "grade": "FR-245",
+          "resins": [
+            "styrenics",
+            "transparent"
+          ],
+          "constraints": [],
+          "role": "Brominated triazine alternative to DBDPE for UL 94 V-0 ABS and HIPS housings",
+          "tradeoffs": "Improves melt flow and UV stability vs DBDPE in ABS/HIPS; confirm ATO ratio and UL 94 rating at exact wall thickness."
+        },
+        {
+          "grade": "BPS",
+          "resins": [
+            "engineering"
+          ],
+          "constraints": [
+            "high-temp"
+          ],
+          "role": "Polymeric brominated polystyrene alternative to DBDPE for PA, PBT and PET",
+          "tradeoffs": "Non-blooming high-temp performance for E&E connectors; validate CTI, mechanical impact and regional compliance."
+        },
+        {
+          "grade": "BT-93W",
+          "resins": [
+            "styrenics",
+            "engineering",
+            "polyolefins",
+            "pvc-cable"
+          ],
+          "constraints": [
+            "high-temp"
+          ],
+          "role": "Non-blooming brominated imide FR for UV-sensitive HIPS, PBT and polyolefins",
+          "tradeoffs": "High thermal and UV stability; verify loading level and ATO synergy in target compound."
+        },
+        {
+          "grade": "ADP",
+          "resins": [
+            "engineering",
+            "pvc-cable"
+          ],
+          "constraints": [
+            "high-temp",
+            "halogen-free"
+          ],
+          "role": "Halogen-free phosphinate FR for glass-filled PA6/PA66, PBT and TPE",
+          "tradeoffs": "Decomposition >350 °C; often combined with MPP or MCA for UL 94 V-0 at 0.8–1.6 mm wall thickness."
+        },
+        {
+          "grade": "MCA",
+          "resins": [
+            "engineering",
+            "pvc-cable"
+          ],
+          "constraints": [
+            "halogen-free"
+          ],
+          "role": "Halogen-free melamine cyanurate for unfilled PA6/PA66, PET and cable jacketing",
+          "tradeoffs": "Cost-effective UL 94 V-0 in unfilled polyamide; less effective alone in glass-fiber reinforced grades without ADP."
+        },
+        {
+          "grade": "MPP",
+          "resins": [
+            "engineering",
+            "polyolefins"
+          ],
+          "constraints": [
+            "high-temp",
+            "halogen-free"
+          ],
+          "role": "Halogen-free melamine polyphosphate synergist for glass-filled PA and intumescent PP",
+          "tradeoffs": "Higher thermal stability (>350 °C) than melamine phosphate; verify dispersion and moisture drying prior to extrusion."
+        },
+        {
+          "grade": "APP",
+          "resins": [
+            "polyolefins",
+            "coatings",
+            "pvc-cable"
+          ],
+          "constraints": [
+            "halogen-free"
+          ],
+          "role": "Halogen-free intumescent Phase II APP for PP, PU foam and intumescent coatings",
+          "tradeoffs": "Requires char former (e.g., PER/triazine) in PP; check water-resistance and surface-treated grade options."
+        },
+        {
+          "grade": "BDP",
+          "resins": [
+            "transparent",
+            "engineering",
+            "styrenics"
+          ],
+          "constraints": [
+            "high-temp",
+            "halogen-free"
+          ],
+          "role": "Halogen-free oligomeric phosphate ester for PC/ABS and PPO/HIPS alloys",
+          "tradeoffs": "Liquid dosing at compounding extruder; monitor HDT retention and hydrolytic stability vs RDP."
+        },
+        {
+          "grade": "HPCTP",
+          "resins": [
+            "transparent",
+            "engineering",
+            "coatings"
+          ],
+          "constraints": [
+            "high-temp",
+            "halogen-free"
+          ],
+          "role": "Halogen-free solid phosphazene FR for PC, PC/ABS, PA and epoxy laminates",
+          "tradeoffs": "High thermal stability and solid feeding advantage over liquid phosphates; validate UL 94 and transparency impact."
+        },
+        {
+          "grade": "ZHS",
+          "resins": [
+            "pvc-cable",
+            "coatings"
+          ],
+          "constraints": [
+            "halogen-free",
+            "low-smoke"
+          ],
+          "role": "Halogen-free smoke suppressant and partial/full ATO replacement (<200 °C processing)",
+          "tradeoffs": "Dehydrates near 180–200 °C—ideal for PVC cable and elastomers; switch to anhydrous ZS for processing >200 °C."
+        },
+        {
+          "grade": "ZS",
+          "resins": [
+            "pvc-cable",
+            "engineering",
+            "polyolefins"
+          ],
+          "constraints": [
+            "high-temp",
+            "halogen-free",
+            "low-smoke"
+          ],
+          "role": "High-temperature anhydrous zinc stannate smoke suppressant and char synergist (>200 °C)",
+          "tradeoffs": "Suitable for PA, PBT and high-temp cable compounds where ZHS dehydration is too early."
+        }
+      ]
+    },
+    {
+      "id": "halogen-free",
+      "label": "Halogen-Free & Low-Smoke Transition",
+      "badge": "E&E / Cable / Eco-RSL",
+      "summary": "For customer Restricted Substances Lists (RSL), IEC halogen-free E&E parts, or low-smoke cable compounds, formulators screen phosphorus-, nitrogen-, and tin-based non-halogen flame retardants and synergists matched to processing temperature and UL 94 / GWIT targets.",
+      "guide_url": "https://lanjingchemical.com/insights/dmdpb-flame-retardant-synergist-guide/",
+      "official_references": [
+        {
+          "label": "ECHA — Chemical substance information portal",
+          "url": "https://chem.echa.europa.eu/"
+        }
+      ],
+      "candidates": [
+        {
+          "grade": "ADP",
+          "resins": [
+            "engineering",
+            "pvc-cable"
+          ],
+          "constraints": [
+            "high-temp",
+            "halogen-free"
+          ],
+          "role": "Halogen-free phosphinate FR for glass-filled PA6/PA66, PBT and TPE",
+          "tradeoffs": "Decomposition >350 °C; often combined with MPP or MCA for UL 94 V-0 at 0.8–1.6 mm wall thickness."
+        },
+        {
+          "grade": "MCA",
+          "resins": [
+            "engineering",
+            "pvc-cable"
+          ],
+          "constraints": [
+            "halogen-free"
+          ],
+          "role": "Halogen-free melamine cyanurate for unfilled PA6/PA66, PET and cable jacketing",
+          "tradeoffs": "Cost-effective UL 94 V-0 in unfilled polyamide; less effective alone in glass-fiber reinforced grades without ADP."
+        },
+        {
+          "grade": "MPP",
+          "resins": [
+            "engineering",
+            "polyolefins"
+          ],
+          "constraints": [
+            "high-temp",
+            "halogen-free"
+          ],
+          "role": "Halogen-free melamine polyphosphate synergist for glass-filled PA and intumescent PP",
+          "tradeoffs": "Higher thermal stability (>350 °C) than melamine phosphate; verify dispersion and moisture drying prior to extrusion."
+        },
+        {
+          "grade": "APP",
+          "resins": [
+            "polyolefins",
+            "coatings",
+            "pvc-cable"
+          ],
+          "constraints": [
+            "halogen-free"
+          ],
+          "role": "Halogen-free intumescent Phase II APP for PP, PU foam and intumescent coatings",
+          "tradeoffs": "Requires char former (e.g., PER/triazine) in PP; check water-resistance and surface-treated grade options."
+        },
+        {
+          "grade": "BDP",
+          "resins": [
+            "transparent",
+            "engineering",
+            "styrenics"
+          ],
+          "constraints": [
+            "high-temp",
+            "halogen-free"
+          ],
+          "role": "Halogen-free oligomeric phosphate ester for PC/ABS and PPO/HIPS alloys",
+          "tradeoffs": "Liquid dosing at compounding extruder; monitor HDT retention and hydrolytic stability vs RDP."
+        },
+        {
+          "grade": "HPCTP",
+          "resins": [
+            "transparent",
+            "engineering",
+            "coatings"
+          ],
+          "constraints": [
+            "high-temp",
+            "halogen-free"
+          ],
+          "role": "Halogen-free solid phosphazene FR for PC, PC/ABS, PA and epoxy laminates",
+          "tradeoffs": "High thermal stability and solid feeding advantage over liquid phosphates; validate UL 94 and transparency impact."
+        },
+        {
+          "grade": "ZHS",
+          "resins": [
+            "pvc-cable",
+            "coatings"
+          ],
+          "constraints": [
+            "halogen-free",
+            "low-smoke"
+          ],
+          "role": "Halogen-free smoke suppressant and partial/full ATO replacement (<200 °C processing)",
+          "tradeoffs": "Dehydrates near 180–200 °C—ideal for PVC cable and elastomers; switch to anhydrous ZS for processing >200 °C."
+        },
+        {
+          "grade": "ZS",
+          "resins": [
+            "pvc-cable",
+            "engineering",
+            "polyolefins"
+          ],
+          "constraints": [
+            "high-temp",
+            "halogen-free",
+            "low-smoke"
+          ],
+          "role": "High-temperature anhydrous zinc stannate smoke suppressant and char synergist (>200 °C)",
+          "tradeoffs": "Suitable for PA, PBT and high-temp cable compounds where ZHS dehydration is too early."
+        },
+        {
+          "grade": "DMDPB",
+          "resins": [
+            "styrenics",
+            "polyolefins",
+            "transparent"
+          ],
+          "constraints": [
+            "halogen-free"
+          ],
+          "role": "Non-peroxide C-C free-radical FR synergist for EPS/XPS, PS and PP",
+          "tradeoffs": "Enables lower flame-retardant loading and improved melt processing; confirm decomposition temperature window in foam extrusion."
+        }
+      ]
+    }
+  ],
+  "selector_playbooks": [
+    {
+      "id": "pp-pe-base-ao",
+      "title": "PP / PE Extrusion & Compounding Base Stabilization",
+      "resins": [
+        "pp",
+        "pe"
+      ],
+      "goals": [
+        "heat-stability"
+      ],
+      "temps": [
+        "mid"
+      ],
+      "summary": "Pair a hindered phenolic primary antioxidant with a secondary phosphite hydroperoxide decomposer to control melt-flow drift, gel formation and yellowing during multi-pass polyolefin extrusion—or use a pre-blended package for simplified feeder dosing.",
+      "components": [
+        {
+          "grade": "AO-1010",
+          "role": "Primary AO",
+          "note": "High-MW phenolic radical scavenger for long-term thermal aging (or AO-1076 for lower-melting PE/film dispersion)."
+        },
+        {
+          "grade": "AO-168",
+          "role": "Secondary AO",
+          "note": "Phosphite processing stabilizer decomposing hydroperoxides during melt compounding."
+        },
+        {
+          "grade": "AO-B215",
+          "role": "Pre-Blend Option",
+          "note": "2:1 phosphite/phenolic blend (or AO-B900 4:1) to reduce weighing steps in masterbatch lines."
+        }
+      ],
+      "package_grades": [
+        "AO-1010",
+        "AO-168",
+        "AO-B215"
+      ],
+      "trial_checks": "Compare MFR retention, yellowness index after multiple extrusion passes, OIT (Oxidation Induction Time), and AO-168 free 2,4-DTBP / acid value on incoming COA.",
+      "guide_url": "https://lanjingchemical.com/applications/polyolefin-processing-stability/"
+    },
+    {
+      "id": "hdpe-pipe-extraction",
+      "title": "High-Extraction-Resistance HDPE Pipe & Hot-Water PP",
+      "resins": [
+        "pe",
+        "pp"
+      ],
+      "goals": [
+        "heat-stability"
+      ],
+      "temps": [
+        "mid"
+      ],
+      "summary": "Designed for pressure pipes, geo-membranes and hot-water contact polyolefins where low water-extraction loss and long-term oxidative induction time (OIT) are decisive.",
+      "components": [
+        {
+          "grade": "AO-1330",
+          "role": "Primary AO",
+          "note": "Non-staining, high-MW tris-phenolic antioxidant with strong resistance to water extraction."
+        },
+        {
+          "grade": "AO-168",
+          "role": "Secondary AO",
+          "note": "Hydrolysis-resistant phosphite protecting melt viscosity during pipe extrusion."
+        },
+        {
+          "grade": "AO-626",
+          "role": "High-Activity Alt",
+          "note": "Diphosphite option for severe thermal history—verify moisture-barrier storage."
+        }
+      ],
+      "package_grades": [
+        "AO-1330",
+        "AO-168",
+        "AO-626"
+      ],
+      "trial_checks": "Verify hydrostatic pressure aging, hot-water OIT retention, organoleptic/color neutrality and moisture-protected handling for diphosphite trials.",
+      "guide_url": "https://lanjingchemical.com/insights/ao-168-tds-specifications-hydrolysis-and-processing-guide/"
+    },
+    {
+      "id": "xlpe-copper-cable",
+      "title": "XLPE / PP Wire & Cable Copper-Contact Thermal Aging",
+      "resins": [
+        "pe",
+        "pp",
+        "pvc-cable"
+      ],
+      "goals": [
+        "heat-stability"
+      ],
+      "temps": [
+        "mid"
+      ],
+      "summary": "Copper conductors catalyze rapid oxidative degradation in polyolefin cable insulation. Combining a dedicated metal deactivator with primary/secondary antioxidants extends oven-aging lifetime.",
+      "components": [
+        {
+          "grade": "AO-1024",
+          "role": "Metal Deactivator",
+          "note": "Chelates copper and transition-metal ions while providing phenolic stabilization."
+        },
+        {
+          "grade": "AO-1010",
+          "role": "Primary AO",
+          "note": "Core long-term heat stabilizer in XLPE/PP insulation compounds."
+        },
+        {
+          "grade": "AO-DSTDP",
+          "role": "Long-Term Synergist",
+          "note": "Thioester secondary synergist for severe extended oven-aging (verify odor & peroxide-cure interaction)."
+        }
+      ],
+      "package_grades": [
+        "AO-1024",
+        "AO-1010",
+        "AO-DSTDP"
+      ],
+      "trial_checks": "Evaluate copper-contact oven aging elongation retention, peroxide-crosslinking scorch interference (for XLPE), and dielectric stability.",
+      "guide_url": null
+    },
+    {
+      "id": "pa-pom-high-temp",
+      "title": "PA6 / PA66 / POM High-Temp Non-Discoloring Heat Stabilization",
+      "resins": [
+        "engineering"
+      ],
+      "goals": [
+        "heat-stability"
+      ],
+      "temps": [
+        "high"
+      ],
+      "summary": "Polyamides and engineering polymers compounded above 260 °C require amide-compatible phenolic antioxidants paired with high-temperature phosphites to preserve color and mechanical toughness.",
+      "components": [
+        {
+          "grade": "AO-1098",
+          "role": "Primary AO",
+          "note": "Amide-linked hindered phenol tailored for PA6/PA66/POM with minimal yellowing."
+        },
+        {
+          "grade": "AO-168",
+          "role": "Secondary AO",
+          "note": "Low-volatility phosphite protecting melt stability above 260 °C."
+        },
+        {
+          "grade": "AO-626",
+          "role": "Color Control Alt",
+          "note": "High-efficiency diphosphite option where white/light-colored PA retention is critical."
+        }
+      ],
+      "package_grades": [
+        "AO-1098",
+        "AO-168",
+        "AO-626"
+      ],
+      "trial_checks": "Verify drying prior to compounding, yellowing after thermal aging at 150–180 °C, and compatibility with glass-fiber sizing.",
+      "guide_url": null
+    },
+    {
+      "id": "polyolefin-outdoor-molding",
+      "title": "Polyolefin Outdoor Thick-Section & Injection Molding",
+      "resins": [
+        "pp",
+        "pe"
+      ],
+      "goals": [
+        "weathering"
+      ],
+      "temps": [
+        "mid"
+      ],
+      "summary": "Combine UV absorption with hindered amine radical scavenging plus base melt stabilization to prevent chalking, crazing and gloss loss in outdoor PP/PE crates, stadium seats, automotive trim and tapes.",
+      "components": [
+        {
+          "grade": "UV-531",
+          "role": "UV Absorber",
+          "note": "Benzophenone UV absorber effective in polyolefin thick sections and masterbatches."
+        },
+        {
+          "grade": "HALS-770",
+          "role": "Fast-Acting HALS",
+          "note": "Low-MW HALS for thick-section PP/TPO (switch to HALS-944 or HALS-2020 for low migration in thin parts)."
+        },
+        {
+          "grade": "AO-1010",
+          "role": "Primary AO",
+          "note": "Base phenolic processing and thermal-aging protection."
+        },
+        {
+          "grade": "AO-168",
+          "role": "Secondary AO",
+          "note": "Prevents discoloration during compounding and recycling."
+        }
+      ],
+      "package_grades": [
+        "UV-531",
+        "HALS-770",
+        "AO-1010",
+        "AO-168"
+      ],
+      "trial_checks": "Run QUV or Xenon-arc accelerated weathering (color Delta E and impact retention) and check HALS-pigment or flame-retardant basicity interactions.",
+      "guide_url": "https://lanjingchemical.com/insights/hals-vs-uv-absorbers-outdoor-plastics/"
+    },
+    {
+      "id": "agro-film-weathering",
+      "title": "LDPE / LLDPE / EVA Agricultural & Greenhouse Film",
+      "resins": [
+        "agro-film",
+        "pe"
+      ],
+      "goals": [
+        "weathering",
+        "acid-resistant"
+      ],
+      "temps": [
+        "low",
+        "mid"
+      ],
+      "summary": "Thin greenhouse films face intense solar UV, high surface-to-volume migration loss and sulfur/halogen agrochemical exposure. High-MW HALS blends and low-basicity NOR-HALS or nickel quenchers protect film elongation.",
+      "components": [
+        {
+          "grade": "HALS-783",
+          "role": "High-MW HALS Blend",
+          "note": "Synergistic 622/944 oligomeric blend providing low migration and long-term film weatherability (or HALS-119)."
+        },
+        {
+          "grade": "UV-531",
+          "role": "UV Absorber",
+          "note": "Broad UV-A/B absorption synergistic with oligomeric HALS in PE/EVA films."
+        },
+        {
+          "grade": "HALS-123",
+          "role": "Acid-Resistant NOR-HALS",
+          "note": "Low-basicity aminoether HALS resisting deactivation from sulfur pesticides or acidic atmospheres."
+        },
+        {
+          "grade": "UV-1084",
+          "role": "Ni-Quencher Option",
+          "note": "Alternative pesticide-resistant UV quencher where slight greenish tint is acceptable."
+        }
+      ],
+      "package_grades": [
+        "HALS-783",
+        "UV-531",
+        "HALS-123",
+        "UV-1084"
+      ],
+      "trial_checks": "Verify film thickness, regional kilo-Langley exposure target, agrochemical contact protocol and HALS-783 powder vs granule masterbatch dispersion.",
+      "guide_url": "https://lanjingchemical.com/applications/agricultural-film-weatherability/"
+    },
+    {
+      "id": "pc-pmma-uv-low-vol",
+      "title": "PC / PMMA / PC-ABS Low-Volatility UV Protection (EU UV-328 Free)",
+      "resins": [
+        "transparent",
+        "engineering"
+      ],
+      "goals": [
+        "weathering"
+      ],
+      "temps": [
+        "high"
+      ],
+      "summary": "High-temperature glazing, lighting covers and PC/ABS housings require ultra-low-volatility UV absorbers to avoid die plate-out and yellowing—while staying clear of restricted UV-328.",
+      "components": [
+        {
+          "grade": "UV-234",
+          "role": "Primary UV Absorber",
+          "note": "High-MW benzotriazole with low extrusion volatility for PC, PA, POM and polyesters."
+        },
+        {
+          "grade": "UV-329",
+          "role": "Optical Clarity Alt",
+          "note": "Broad-spectrum benzotriazole suited for PC, PMMA, PVB and PC/ABS."
+        },
+        {
+          "grade": "UV-1577",
+          "role": "Non-Benzotriazole Triazine",
+          "note": "Ultra-low volatility triazine UV absorber for thin co-extruded PC/PET cap layers."
+        },
+        {
+          "grade": "AO-168",
+          "role": "Processing Stabilizer",
+          "note": "Maintains initial optical clarity and low yellowness index during melt extrusion."
+        }
+      ],
+      "package_grades": [
+        "UV-234",
+        "UV-329",
+        "UV-1577",
+        "AO-168"
+      ],
+      "trial_checks": "Test extrusion plate-out at >280 °C, initial yellowness index (YI), haze and accelerated weathering under automotive/glazing test specs.",
+      "guide_url": "https://lanjingchemical.com/insights/uv-328-and-dbdpe-regulatory-transition-guide/"
+    },
+    {
+      "id": "coatings-exterior-uv",
+      "title": "Automotive & Industrial Coatings Exterior Weathering",
+      "resins": [
+        "coatings"
+      ],
+      "goals": [
+        "weathering",
+        "acid-resistant"
+      ],
+      "temps": [
+        "low"
+      ],
+      "summary": "Liquid UV absorbers paired with liquid HALS simplify dispersion in clearcoats, PU topcoats and industrial paints; switch to aminoether NOR-HALS in acid-catalyzed or low-pH curing systems.",
+      "components": [
+        {
+          "grade": "UV-1130",
+          "role": "Liquid UV Absorber",
+          "note": "Broad-spectrum liquid benzotriazole UV absorber for automotive and wood/industrial coatings."
+        },
+        {
+          "grade": "UV-3039",
+          "role": "Liquid Polar UV Alt",
+          "note": "Octocrylene liquid UV absorber for PVC, PU, adhesives and acrylic coatings."
+        },
+        {
+          "grade": "HALS-292",
+          "role": "Liquid HALS",
+          "note": "Standard liquid HALS protecting gloss and preventing cracking in non-acidic coatings."
+        },
+        {
+          "grade": "HALS-123",
+          "role": "Acid-Catalyzed NOR-HALS",
+          "note": "Non-basic N-OR liquid HALS preventing cure inhibition in acid-catalyzed topcoats."
+        }
+      ],
+      "package_grades": [
+        "UV-1130",
+        "HALS-292",
+        "HALS-123",
+        "UV-3039"
+      ],
+      "trial_checks": "Check resin/solvent compatibility, cure speed interference in acid-catalyzed systems, initial Gardner/APHA color and gloss retention after QUV.",
+      "guide_url": "https://lanjingchemical.com/insights/nor-hals-123-vs-hals-770-944-622-tds-guide/"
+    },
+    {
+      "id": "abs-hips-fr-housing",
+      "title": "ABS / HIPS UL 94 V-0 Housings (DBDPE Alternative Track)",
+      "resins": [
+        "styrenics",
+        "transparent"
+      ],
+      "goals": [
+        "flame-retardant"
+      ],
+      "temps": [
+        "mid"
+      ],
+      "summary": "For E&E enclosures and appliance housings seeking improved melt flow, UV stability or transition away from DBDPE SVHC scrutiny, brominated triazine or imide systems paired with base antioxidants offer proven UL 94 V-0 routes.",
+      "components": [
+        {
+          "grade": "FR-245",
+          "role": "Primary FR",
+          "note": "Brominated triazine providing balanced melt flow, UV stability and whiteness in ABS/HIPS."
+        },
+        {
+          "grade": "BT-93W",
+          "role": "High-UV / Non-Blooming Alt",
+          "note": "Brominated imide option where superior thermal and UV color stability are required."
+        },
+        {
+          "grade": "AO-1076",
+          "role": "Primary AO",
+          "note": "Styrenic-compatible phenolic stabilizer limiting thermal discoloration."
+        },
+        {
+          "grade": "AO-168",
+          "role": "Secondary AO",
+          "note": "Protects melt viscosity during high-shear twin-screw compounding."
+        }
+      ],
+      "package_grades": [
+        "FR-245",
+        "BT-93W",
+        "AO-1076",
+        "AO-168"
+      ],
+      "trial_checks": "Verify UL 94 vertical burn at exact wall thickness (1.6 / 3.2 mm), antimony trioxide (ATO) ratio, Izod impact retention and destination regulatory declarations.",
+      "guide_url": "https://lanjingchemical.com/applications/abs-hips-flame-retardant-sourcing/"
+    },
+    {
+      "id": "pa-pbt-halogen-free",
+      "title": "Halogen-Free Glass-Filled PA6 / PA66 & PBT E&E Compounds",
+      "resins": [
+        "engineering"
+      ],
+      "goals": [
+        "flame-retardant"
+      ],
+      "temps": [
+        "high"
+      ],
+      "summary": "Electrical connectors, breakers and EV components increasingly require halogen-free UL 94 V-0 at 0.8–1.6 mm with high CTI. Phosphinate + melamine polyphosphate synergy delivers thermal stability above 300 °C.",
+      "components": [
+        {
+          "grade": "ADP",
+          "role": "Primary Halogen-Free FR",
+          "note": "Aluminum diethyl phosphinate (>350 °C decomposition) for glass-filled PA and PBT."
+        },
+        {
+          "grade": "MPP",
+          "role": "N-P Synergist",
+          "note": "Melamine polyphosphate (CAS 218768-84-4) boosting char formation alongside ADP."
+        },
+        {
+          "grade": "MCA",
+          "role": "Unfilled PA Option",
+          "note": "Cost-effective halogen-free UL 94 V-0 option for unfilled PA6/PA66 parts."
+        },
+        {
+          "grade": "AO-1098",
+          "role": "High-Temp PA AO",
+          "note": "Preserves color and mechanical strength under high-temp extrusion."
+        }
+      ],
+      "package_grades": [
+        "ADP",
+        "MPP",
+        "MCA",
+        "AO-1098"
+      ],
+      "trial_checks": "Confirm thorough resin/FR drying before extrusion, UL 94 V-0 at target thickness, GWIT/CTI values and screw corrosion/dispersion behavior.",
+      "guide_url": "https://lanjingchemical.com/insights/uv-328-and-dbdpe-regulatory-transition-guide/"
+    },
+    {
+      "id": "pc-abs-halogen-free",
+      "title": "Halogen-Free PC / PC-ABS & PPO Engineering Alloys",
+      "resins": [
+        "transparent",
+        "styrenics",
+        "engineering"
+      ],
+      "goals": [
+        "flame-retardant"
+      ],
+      "temps": [
+        "high"
+      ],
+      "summary": "Non-halogenated IT enclosures, battery housings and thin-wall PC/ABS moldings rely on low-volatility oligomeric phosphate esters or solid cyclic phosphazenes for UL 94 V-0 without blooming.",
+      "components": [
+        {
+          "grade": "BDP",
+          "role": "Liquid Oligomeric FR",
+          "note": "Low-volatility phosphate ester (CAS 5945-33-5) standard for PC/ABS and PPO/HIPS."
+        },
+        {
+          "grade": "HPCTP",
+          "role": "Solid Phosphazene FR",
+          "note": "Solid halogen-free P-N flame retardant offering dry-feeding convenience and high thermal stability."
+        },
+        {
+          "grade": "AO-168",
+          "role": "Processing Stabilizer",
+          "note": "Helps retain optical/color stability during high-temperature alloy compounding."
+        }
+      ],
+      "package_grades": [
+        "BDP",
+        "HPCTP",
+        "AO-168"
+      ],
+      "trial_checks": "Evaluate HDT retention, hydrolytic aging (juicing/plate-out), acid value on BDP COA, and UL 94 anti-dripping synergy (e.g., PTFE dosage).",
+      "guide_url": null
+    },
+    {
+      "id": "pvc-cable-low-smoke",
+      "title": "PVC / Cable Low-Smoke Suppression & Partial ATO Replacement",
+      "resins": [
+        "pvc-cable",
+        "pp",
+        "coatings"
+      ],
+      "goals": [
+        "flame-retardant"
+      ],
+      "temps": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "summary": "To cut smoke density and reduce reliance on expensive antimony trioxide (ATO) in PVC cables, elastomers and intumescent polyolefins, match stannate hydration temperature to compounding heat.",
+      "components": [
+        {
+          "grade": "ZHS",
+          "role": "Smoke Suppressant (<200 °C)",
+          "note": "Zinc hydroxystannate (CAS 12027-96-2) for PVC cable jackets and elastomers below 200 °C."
+        },
+        {
+          "grade": "ZS",
+          "role": "High-Temp Suppressant (>200 °C)",
+          "note": "Anhydrous zinc stannate (CAS 12036-37-2) for engineering cable & PA/PBT above 200 °C."
+        },
+        {
+          "grade": "APP",
+          "role": "Intumescent Option",
+          "note": "Phase II ammonium polyphosphate for halogen-free intumescent PP and fire-retardant coatings."
+        }
+      ],
+      "package_grades": [
+        "ZHS",
+        "ZS",
+        "APP"
+      ],
+      "trial_checks": "Verify compounding peak melt temperature (180–200 °C threshold between ZHS and ZS), NBS smoke density, LOI and mechanical elongation.",
+      "guide_url": null
+    },
+    {
+      "id": "eps-xps-foam-fr",
+      "title": "EPS / XPS Polystyrene Foam Polymeric FR & C-C Synergist",
+      "resins": [
+        "styrenics"
+      ],
+      "goals": [
+        "flame-retardant"
+      ],
+      "temps": [
+        "low",
+        "mid"
+      ],
+      "summary": "Following the global phase-out of HBCD in polystyrene insulation foam, polymeric brominated SBS combined with a non-peroxide C-C free-radical synergist achieves fire performance at lower FR loading.",
+      "components": [
+        {
+          "grade": "BR-SBS",
+          "role": "Polymeric Primary FR",
+          "note": "Polymeric brominated styrene-butadiene copolymer (CAS 1195978-93-8) replacing HBCD."
+        },
+        {
+          "grade": "DMDPB",
+          "role": "C-C Radical Synergist",
+          "note": "Non-peroxide synergist (CAS 1889-67-4) improving flame-retardant efficiency and processing stability."
+        },
+        {
+          "grade": "AO-168",
+          "role": "Secondary Processing AO",
+          "note": "Supports thermal stability during foam extrusion."
+        }
+      ],
+      "package_grades": [
+        "BR-SBS",
+        "DMDPB",
+        "AO-168"
+      ],
+      "trial_checks": "Confirm 5% TGA weight-loss temperature of BR-SBS, cell-structure uniformity during foam expansion, and DIN 4102 B1/B2 or EN 13501-1 fire test compliance.",
+      "guide_url": "https://lanjingchemical.com/insights/dmdpb-flame-retardant-synergist-guide/"
+    },
+    {
+      "id": "pp-clarity-stiffness-whitening",
+      "title": "PP Optical Clarity / Stiffness Nucleation & High-Temp Whitening",
+      "resins": [
+        "pp",
+        "pe",
+        "engineering",
+        "pvc-cable"
+      ],
+      "goals": [
+        "optical"
+      ],
+      "temps": [
+        "mid",
+        "high"
+      ],
+      "summary": "Separate optical clarity (haze reduction in random PP) from flexural stiffness / cycle-time nucleation, and match optical brightener melting range to polymer processing temperature.",
+      "components": [
+        {
+          "grade": "3988",
+          "role": "PP Clarifying Agent",
+          "note": "Sorbitol clarifier (DMDBS) minimizing haze in transparent random-copolymer PP containers."
+        },
+        {
+          "grade": "NA21",
+          "role": "PP Stiffness Nucleator",
+          "note": "Organophosphate nucleator boosting flexural modulus, HDT and molding cycle speed."
+        },
+        {
+          "grade": "OB-1",
+          "role": "High-Temp Brightener",
+          "note": "High-melting (353–359 °C) optical brightener for PET, PA, PP and ABS."
+        },
+        {
+          "grade": "OB",
+          "role": "General / Low-Temp Brightener",
+          "note": "Broad-compatibility brightener (or KCB for EVA/PE, FP-127 for PVC/coatings)."
+        }
+      ],
+      "package_grades": [
+        "3988",
+        "NA21",
+        "OB-1",
+        "OB"
+      ],
+      "trial_checks": "Verify haze/gloss vs flexural modulus targets, avoid over-dosing brighteners (yellowing/blooming), and pair UV-312 if combining UV protection with optical brighteners.",
+      "guide_url": "https://lanjingchemical.com/insights/nucleating-and-clarifying-agents-na21-vs-3988/"
+    }
+  ]
+}
