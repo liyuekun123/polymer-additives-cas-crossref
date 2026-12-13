@@ -10,6 +10,17 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd.** ([lanjingchemical.com](http
 - [Polymer Stabilizer & Flame Retardant Synergy Selector](https://lanjingchemical.com/tools/polymer-stabilizer-selector/)
 - [Additive Dosage, Tonnage & Container Load Estimator](https://lanjingchemical.com/tools/dosage-cost-calculator/)
 - [Side-by-Side Grade Comparison & PDF Sheet](https://lanjingchemical.com/tools/grade-compare/)
+- [Processing Troubleshooting & COA Red-Line Checker](https://lanjingchemical.com/tools/troubleshooting/)
+
+## Popular Brand-Equivalent Qualification Pages
+- [Irganox 1010 Equivalent (`AO-1010`)](https://lanjingchemical.com/tools/equivalents/irganox-1010/)
+- [Irgafos 168 Equivalent (`AO-168`)](https://lanjingchemical.com/tools/equivalents/irgafos-168/)
+- [Irganox 1076 Equivalent (`AO-1076`)](https://lanjingchemical.com/tools/equivalents/irganox-1076/)
+- [Tinuvin 770 Equivalent (`HALS-770`)](https://lanjingchemical.com/tools/equivalents/tinuvin-770/)
+- [Chimassorb 944 Equivalent (`HALS-944`)](https://lanjingchemical.com/tools/equivalents/chimassorb-944/)
+- [Tinuvin 123 Equivalent (`HALS-123`)](https://lanjingchemical.com/tools/equivalents/tinuvin-123/)
+- [Saytex 8010 Equivalent (`DBDPE`)](https://lanjingchemical.com/tools/equivalents/saytex-8010/)
+- [Exolit OP 1230 Equivalent (`ADP`)](https://lanjingchemical.com/tools/equivalents/exolit-op-1230/)
 
 ## Files in This Repository
 - `data/polymer-additives-crossref.json` — Machine-readable JSON dataset (grades, CAS, TDS links, regulatory tracks, playbooks)

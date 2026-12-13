@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "updated_date": "2026-12-13",
   "publisher": {
-    "name": "Qingdao Lanjing Chemical Co., Ltd.",
+    "name": "Qingdao Lanjing Chemical Co., Ltd",
     "name_zh": "青岛澜晶化学有限公司",
     "brand": "Lanjing Chemical",
     "website": "https://lanjingchemical.com/",
@@ -14,12 +14,16 @@
       "iris@lanjingchemical.com"
     ],
     "location": "Room 1003, Building 5, No. 225 Jiushui Road, Qingdao, 266001, Shandong, China",
-    "disambiguation": "Qingdao Lanjing Chemical Co., Ltd. (lanjingchemical.com) is an industrial polymer and rubber additives supplier in Qingdao, Shandong, China. It is unaffiliated with polypropylene/textile yarn manufacturers (e.g., Guangzhou Lanjing Chemical Fiber) or mold-release chemical firms carrying similar names.",
+    "disambiguation": "Qingdao Lanjing Chemical Co., Ltd (lanjingchemical.com) is an industrial polymer and rubber additives supplier in Qingdao, Shandong, China. It is unaffiliated with polypropylene/textile yarn manufacturers (e.g., Guangzhou Lanjing Chemical Fiber) or mold-release chemical firms carrying similar names.",
+    "vendor_verification_note": "Corporate registration credentials and export verification documents are provided directly during formal vendor onboarding or quotation verification.",
     "official_profiles": [
       "https://www.linkedin.com/company/lanjing-chemical/",
+      "https://www.crunchbase.com/organization/qingdao-lanjing-chemical-co-ltd",
+      "https://github.com/liyuekun123/polymer-additives-cas-crossref",
       "https://lanjingchemical.guidechem.com/",
       "https://www.made-in-china.com/showroom/lanjingchemical"
     ],
+    "open_dataset_repo": "https://github.com/liyuekun123/polymer-additives-cas-crossref",
     "eu_reach_note": "For European inquiries, EU REACH coverage availability is confirmed during quotation; specific manufacturer, Only Representative (OR) and registration details are supplied as qualification or orders progress."
   },
   "disclaimer": "Commercial trade names (e.g., Irganox, Irgafos, Tinuvin, Chimassorb, Songnox, Saytex, Exolit, Melapur, Millad, Uvitex) are trademarks of their respective owners and are listed strictly for technical CAS cross-reference lookup. Always verify grade-specific TDS/COA and conduct controlled compound trials.",
@@ -47,13 +51,69 @@
     {
       "name": "Side-by-Side Polymer Additive Grade Comparison & PDF Sheet",
       "url": "https://lanjingchemical.com/tools/grade-compare/"
+    },
+    {
+      "name": "Polymer Processing Troubleshooting & COA Red-Line Checker",
+      "url": "https://lanjingchemical.com/tools/troubleshooting/"
+    }
+  ],
+  "equivalent_guides": [
+    {
+      "slug": "irganox-1010",
+      "reference_name": "Irganox 1010",
+      "lanjing_grade": "AO-1010",
+      "url": "https://lanjingchemical.com/tools/equivalents/irganox-1010/"
+    },
+    {
+      "slug": "irgafos-168",
+      "reference_name": "Irgafos 168",
+      "lanjing_grade": "AO-168",
+      "url": "https://lanjingchemical.com/tools/equivalents/irgafos-168/"
+    },
+    {
+      "slug": "irganox-1076",
+      "reference_name": "Irganox 1076",
+      "lanjing_grade": "AO-1076",
+      "url": "https://lanjingchemical.com/tools/equivalents/irganox-1076/"
+    },
+    {
+      "slug": "tinuvin-770",
+      "reference_name": "Tinuvin 770",
+      "lanjing_grade": "HALS-770",
+      "url": "https://lanjingchemical.com/tools/equivalents/tinuvin-770/"
+    },
+    {
+      "slug": "chimassorb-944",
+      "reference_name": "Chimassorb 944",
+      "lanjing_grade": "HALS-944",
+      "url": "https://lanjingchemical.com/tools/equivalents/chimassorb-944/"
+    },
+    {
+      "slug": "tinuvin-123",
+      "reference_name": "Tinuvin 123",
+      "lanjing_grade": "HALS-123",
+      "url": "https://lanjingchemical.com/tools/equivalents/tinuvin-123/"
+    },
+    {
+      "slug": "saytex-8010",
+      "reference_name": "Saytex 8010",
+      "lanjing_grade": "DBDPE",
+      "url": "https://lanjingchemical.com/tools/equivalents/saytex-8010/"
+    },
+    {
+      "slug": "exolit-op-1230",
+      "reference_name": "Exolit OP 1230",
+      "lanjing_grade": "ADP",
+      "url": "https://lanjingchemical.com/tools/equivalents/exolit-op-1230/"
     }
   ],
   "counts": {
     "verified_grades": 52,
     "published_english_tds": 39,
     "regulatory_candidates": 21,
-    "formulation_playbooks": 14
+    "formulation_playbooks": 14,
+    "troubleshooting_cases": 10,
+    "equivalent_guides": 8
   },
   "grades": [
     {
