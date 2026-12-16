@@ -63,4 +63,4 @@ For customer Restricted Substances Lists (RSL), IEC halogen-free E&E parts, or l
 | `DMDPB` | styrenics, polyolefins, transparent | Non-peroxide C-C free-radical FR synergist for EPS/XPS, PS and PP | Enables lower flame-retardant loading and improved melt processing; confirm decomposition temperature window in foam extrusion. |
 
 ---
-For European inquiries, EU REACH coverage availability is confirmed during quotation; specific manufacturer, Only Representative (OR) and registration details are supplied as qualification or orders progress.
+For European inquiries, EU REACH coverage availability is confirmed during quotation; specific manufacturer, Only Representative (OR) and registration details are supplied as qualification or orders progress. Note: Copper(I) iodide (CuI, CAS 7681-65-4) and Potassium bromide (KBr, CAS 7758-02-3) are supplied without supplier EU REACH registration and are intended for non-EU markets or buyer-registered / <1 MT/yr imports.

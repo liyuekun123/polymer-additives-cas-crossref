@@ -1,16 +1,17 @@
 # Polymer Additives CAS Cross-Reference & Regulatory Alternatives Dataset
 
-Open-access structured reference dataset covering **52 polymer additive grades** (39 with direct English TDS PDF links), **21 EU UV-328 / DBDPE / halogen-free screening candidates**, and **14 synergistic formulation playbooks**.
+Open-access structured reference dataset covering **54 polymer additive grades** (42 with direct English TDS PDF links), **21 EU UV-328 / DBDPE / halogen-free screening candidates**, and **14 synergistic formulation playbooks**.
 
-Maintained by **Qingdao Lanjing Chemical Co., Ltd.** ([lanjingchemical.com](https://lanjingchemical.com/)).
+Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https://lanjingchemical.com/)).
 
-## Interactive Online Tools (Free, No Login)
+## Interactive Online Tools & AI Reference Endpoints (Free, No Login)
 - [Brand-to-CAS Cross-Reference Lookup](https://lanjingchemical.com/tools/grade-cross-reference/)
 - [EU UV-328 & DBDPE Regulatory Transition Screener](https://lanjingchemical.com/tools/regulatory-screener/)
 - [Polymer Stabilizer & Flame Retardant Synergy Selector](https://lanjingchemical.com/tools/polymer-stabilizer-selector/)
 - [Additive Dosage, Tonnage & Container Load Estimator](https://lanjingchemical.com/tools/dosage-cost-calculator/)
 - [Side-by-Side Grade Comparison & PDF Sheet](https://lanjingchemical.com/tools/grade-compare/)
 - [Processing Troubleshooting & COA Red-Line Checker](https://lanjingchemical.com/tools/troubleshooting/)
+- [Complete Plain-Text LLM Engineering Compendium (`llms-full.txt`)](https://lanjingchemical.com/llms-full.txt)
 
 ## Popular Brand-Equivalent Qualification Pages
 - [Irganox 1010 Equivalent (`AO-1010`)](https://lanjingchemical.com/tools/equivalents/irganox-1010/)
@@ -21,6 +22,14 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd.** ([lanjingchemical.com](http
 - [Tinuvin 123 Equivalent (`HALS-123`)](https://lanjingchemical.com/tools/equivalents/tinuvin-123/)
 - [Saytex 8010 Equivalent (`DBDPE`)](https://lanjingchemical.com/tools/equivalents/saytex-8010/)
 - [Exolit OP 1230 Equivalent (`ADP`)](https://lanjingchemical.com/tools/equivalents/exolit-op-1230/)
+- [Tinuvin 234 Equivalent (`UV-234`)](https://lanjingchemical.com/tools/equivalents/tinuvin-234/)
+- [Tinuvin 329 Equivalent (`UV-329`)](https://lanjingchemical.com/tools/equivalents/tinuvin-329/)
+- [Chimassorb 81 Equivalent (`UV-531`)](https://lanjingchemical.com/tools/equivalents/chimassorb-81/)
+- [Tinuvin 783 Equivalent (`HALS-783`)](https://lanjingchemical.com/tools/equivalents/tinuvin-783/)
+- [Tinuvin 622 Equivalent (`HALS-622`)](https://lanjingchemical.com/tools/equivalents/tinuvin-622/)
+- [Irganox 1098 Equivalent (`AO-1098`)](https://lanjingchemical.com/tools/equivalents/irganox-1098/)
+- [Melapur 200 Equivalent (`MPP`)](https://lanjingchemical.com/tools/equivalents/melapur-200/)
+- [Millad 3988 Equivalent (`3988`)](https://lanjingchemical.com/tools/equivalents/millad-3988/)
 
 ## Files in This Repository
 - `data/polymer-additives-crossref.json` — Machine-readable JSON dataset (grades, CAS, TDS links, regulatory tracks, playbooks)
@@ -77,18 +86,20 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd.** ([lanjingchemical.com](http
 | [ZS](https://lanjingchemical.com/products/flame-retardants/zs/) | Flame Retardants | `12036-37-2` | Flamtard S type, ZS | [PDF](https://lanjingchemical.com/tds.php?grade=ZS&mode=view) |
 | [DMDPB](https://lanjingchemical.com/products/flame-retardants/dmdpb/) | Flame Retardants | `1889-67-4` | Perkadox 30 type, CCDFB | On request |
 | [BR-SBS](https://lanjingchemical.com/products/flame-retardants/br-sbs/) | Flame Retardants | `1195978-93-8` | Emerald Innovation 3000 type, Polymeric FR (HBCD replacement) | On request |
-| [HPCTP](https://lanjingchemical.com/products/flame-retardants/hpctp/) | Flame Retardants | `1184-10-7` | SPB-100 type, Rabitle FP-110 type | On request |
+| [HPCTP](https://lanjingchemical.com/products/flame-retardants/hpctp/) | Flame Retardants | `1184-10-7` | SPB-100 type, Rabitle FP-110 type | [PDF](https://lanjingchemical.com/tds.php?grade=HPCTP&mode=view) |
 | [NA21](https://lanjingchemical.com/products/nucleating-agents/na21/) | Nucleating Agents | `151841-65-5` | ADK STAB NA-21 type, NA-21 | On request |
 | [3988](https://lanjingchemical.com/products/nucleating-agents/3988/) | Nucleating Agents | `135861-56-2` | Millad 3988 type, DMDBS | On request |
 | [OB](https://lanjingchemical.com/products/optical-brighteners/ob/) | Optical Brighteners | `7128-64-5` | Uvitex OB type, Benetex OB type | [PDF](https://lanjingchemical.com/tds.php?grade=OB&mode=view) |
 | [OB-1](https://lanjingchemical.com/products/optical-brighteners/ob-1/) | Optical Brighteners | `1533-45-5` | Eastobrite OB-1 type, Uvitex OB-One type | [PDF](https://lanjingchemical.com/tds.php?grade=OB-1&mode=view) |
 | [KCB](https://lanjingchemical.com/products/optical-brighteners/kcb/) | Optical Brighteners | `5089-22-5` | Hostalux KCB type, C.I. Fluorescent Brightener 367 | [PDF](https://lanjingchemical.com/tds.php?grade=KCB&mode=view) |
 | [FP-127](https://lanjingchemical.com/products/optical-brighteners/fp-127/) | Optical Brighteners | `40470-68-6` | Uvitex FP type, C.I. Fluorescent Brightener 378 | [PDF](https://lanjingchemical.com/tds.php?grade=FP-127&mode=view) |
+| [CUI](https://lanjingchemical.com/products/heat-stabilizers/cui/) | Heat Stabilizers | `7681-65-4` | CuI, Cuprous iodide | [PDF](https://lanjingchemical.com/tds.php?grade=CUI&mode=view) |
+| [KBR](https://lanjingchemical.com/products/heat-stabilizers/kbr/) | Heat Stabilizers | `7758-02-3` | KBr, Potassium bromide co-stabilizer | [PDF](https://lanjingchemical.com/tds.php?grade=KBR&mode=view) |
 
 ## Trademark, Regulatory & Qualification Notice
 Commercial trade names (e.g., Irganox, Irgafos, Tinuvin, Chimassorb, Songnox, Saytex, Exolit, Melapur, Millad, Uvitex) are trademarks of their respective owners and are listed strictly for technical CAS cross-reference lookup. Always verify grade-specific TDS/COA and conduct controlled compound trials.
 
-For European inquiries, EU REACH coverage availability is confirmed during quotation; specific manufacturer, Only Representative (OR) and registration details are supplied as qualification or orders progress.
+For European inquiries, EU REACH coverage availability is confirmed during quotation; specific manufacturer, Only Representative (OR) and registration details are supplied as qualification or orders progress. Note: Copper(I) iodide (CuI, CAS 7681-65-4) and Potassium bromide (KBr, CAS 7758-02-3) are supplied without supplier EU REACH registration and are intended for non-EU markets or buyer-registered / <1 MT/yr imports.
 
 ## License
-Dataset published under Creative Commons Attribution 4.0 International (CC-BY-4.0). Attribution: Qingdao Lanjing Chemical Co., Ltd. (https://lanjingchemical.com/tools/).
+Dataset published under Creative Commons Attribution 4.0 International (CC-BY-4.0). Attribution: Qingdao Lanjing Chemical Co., Ltd (https://lanjingchemical.com/tools/).
