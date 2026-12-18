@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_date": "2026-12-16",
+  "updated_date": "2026-12-17",
   "publisher": {
     "name": "Qingdao Lanjing Chemical Co., Ltd",
     "name_zh": "青岛澜晶化学有限公司",
@@ -165,8 +165,8 @@
     }
   ],
   "counts": {
-    "verified_grades": 54,
-    "published_english_tds": 42,
+    "verified_grades": 55,
+    "published_english_tds": 44,
     "regulatory_candidates": 21,
     "formulation_playbooks": 14,
     "troubleshooting_cases": 10,
@@ -995,6 +995,31 @@
       "technical_guide_url": null
     },
     {
+      "grade": "FR-972",
+      "cas": "97416-84-7",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Aromatic-aliphatic brominated flame retardant (HBCD replacement)",
+      "market_references": [
+        "FR-972",
+        "SR-130 type",
+        "TBBA-bis(2,3-dibromo-2-methylpropyl ether)"
+      ],
+      "typical_resins": [
+        "EPS",
+        "XPS",
+        "PS",
+        "PP",
+        "PE"
+      ],
+      "coa_checkpoints": "Bromine (>=65.0%), purity (>=95.0%), melting point (>=102 °C), TGA -1% (>=240 °C), volatiles (<=0.3%)",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/fr-972/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=FR-972&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=FR-972&mode=download",
+      "technical_guide_url": null
+    },
+    {
       "grade": "BT-93W",
       "cas": "32588-76-4",
       "family_slug": "flame-retardants",
@@ -1311,9 +1336,9 @@
       ],
       "coa_checkpoints": "HBCD regulatory replacement in EPS/XPS foam, Br content (~65%), 5% TGA decomposition temp",
       "product_url": "https://lanjingchemical.com/products/flame-retardants/br-sbs/",
-      "tds_available": false,
-      "tds_view_url": null,
-      "tds_download_url": null,
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=BR-SBS&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=BR-SBS&mode=download",
       "technical_guide_url": null
     },
     {

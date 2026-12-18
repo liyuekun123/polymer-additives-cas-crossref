@@ -1,6 +1,6 @@
 # Polymer Additives CAS Cross-Reference & Regulatory Alternatives Dataset
 
-Open-access structured reference dataset covering **54 polymer additive grades** (42 with direct English TDS PDF links), **21 EU UV-328 / DBDPE / halogen-free screening candidates**, and **14 synergistic formulation playbooks**.
+Open-access structured reference dataset covering **55 polymer additive grades** (44 with direct English TDS PDF links), **21 EU UV-328 / DBDPE / halogen-free screening candidates**, and **14 synergistic formulation playbooks**.
 
 Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https://lanjingchemical.com/)).
 
@@ -73,6 +73,7 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https
 | [DBDPE](https://lanjingchemical.com/products/flame-retardants/dbdpe/) | Flame Retardants | `84852-53-9` | Saytex 8010 type, FR-1410 type | [PDF](https://lanjingchemical.com/tds.php?grade=DBDPE&mode=view) |
 | [FR-245](https://lanjingchemical.com/products/flame-retardants/fr-245/) | Flame Retardants | `25713-60-4` | FR-245, Tris(tribromophenyl) cyanurate | [PDF](https://lanjingchemical.com/tds.php?grade=FR-245&mode=view) |
 | [FR-370](https://lanjingchemical.com/products/flame-retardants/fr-370/) | Flame Retardants | `19186-97-1` | FR-370, TBNPA phosphate | [PDF](https://lanjingchemical.com/tds.php?grade=FR-370&mode=view) |
+| [FR-972](https://lanjingchemical.com/products/flame-retardants/fr-972/) | Flame Retardants | `97416-84-7` | FR-972, SR-130 type | [PDF](https://lanjingchemical.com/tds.php?grade=FR-972&mode=view) |
 | [BT-93W](https://lanjingchemical.com/products/flame-retardants/bt-93w/) | Flame Retardants | `32588-76-4` | Saytex BT-93W type, EBTBP | [PDF](https://lanjingchemical.com/tds.php?grade=BT-93W&mode=view) |
 | [BDDP](https://lanjingchemical.com/products/flame-retardants/bddp/) | Flame Retardants | `21850-44-2` | FR-720 type, Saytex HP-800 type | [PDF](https://lanjingchemical.com/tds.php?grade=BDDP&mode=view) |
 | [BPS](https://lanjingchemical.com/products/flame-retardants/bps/) | Flame Retardants | `88497-56-7` | Saytex HP-3010 type, Saytex HP-7010 type | On request |
@@ -85,7 +86,7 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https
 | [ZHS](https://lanjingchemical.com/products/flame-retardants/zhs/) | Flame Retardants | `12027-96-2` | Flamtard H type, ZHS | [PDF](https://lanjingchemical.com/tds.php?grade=ZHS&mode=view) |
 | [ZS](https://lanjingchemical.com/products/flame-retardants/zs/) | Flame Retardants | `12036-37-2` | Flamtard S type, ZS | [PDF](https://lanjingchemical.com/tds.php?grade=ZS&mode=view) |
 | [DMDPB](https://lanjingchemical.com/products/flame-retardants/dmdpb/) | Flame Retardants | `1889-67-4` | Perkadox 30 type, CCDFB | On request |
-| [BR-SBS](https://lanjingchemical.com/products/flame-retardants/br-sbs/) | Flame Retardants | `1195978-93-8` | Emerald Innovation 3000 type, Polymeric FR (HBCD replacement) | On request |
+| [BR-SBS](https://lanjingchemical.com/products/flame-retardants/br-sbs/) | Flame Retardants | `1195978-93-8` | Emerald Innovation 3000 type, Polymeric FR (HBCD replacement) | [PDF](https://lanjingchemical.com/tds.php?grade=BR-SBS&mode=view) |
 | [HPCTP](https://lanjingchemical.com/products/flame-retardants/hpctp/) | Flame Retardants | `1184-10-7` | SPB-100 type, Rabitle FP-110 type | [PDF](https://lanjingchemical.com/tds.php?grade=HPCTP&mode=view) |
 | [NA21](https://lanjingchemical.com/products/nucleating-agents/na21/) | Nucleating Agents | `151841-65-5` | ADK STAB NA-21 type, NA-21 | On request |
 | [3988](https://lanjingchemical.com/products/nucleating-agents/3988/) | Nucleating Agents | `135861-56-2` | Millad 3988 type, DMDBS | On request |
