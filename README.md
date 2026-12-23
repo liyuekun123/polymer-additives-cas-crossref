@@ -1,6 +1,6 @@
 # Polymer Additives CAS Cross-Reference & Regulatory Alternatives Dataset
 
-Open-access structured reference dataset covering **55 polymer additive grades** (44 with direct English TDS PDF links), **21 EU UV-328 / DBDPE / halogen-free screening candidates**, and **14 synergistic formulation playbooks**.
+Open-access structured reference dataset covering **59 polymer additive grades** (48 with direct English TDS PDF links), **21 EU UV-328 / DBDPE / halogen-free screening candidates**, and **14 synergistic formulation playbooks**.
 
 Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https://lanjingchemical.com/)).
 
@@ -50,6 +50,7 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https
 | [AO-1098](https://lanjingchemical.com/products/antioxidants/ao-1098/) | Antioxidants | `23128-74-7` | Irganox 1098 type, Songnox 1098 type | [PDF](https://lanjingchemical.com/tds.php?grade=AO-1098&mode=view) |
 | [AO-3114](https://lanjingchemical.com/products/antioxidants/ao-3114/) | Antioxidants | `27676-62-6` | Irganox 3114 type, Songnox 3114 type | On request |
 | [AO-DSTDP](https://lanjingchemical.com/products/antioxidants/ao-dstdp/) | Antioxidants | `693-36-7` | Irganox PS 802 type, DSTDP | On request |
+| [AO-TPP](https://lanjingchemical.com/products/antioxidants/ao-tpp/) | Antioxidants | `101-02-0` | Triphenyl phosphite, Weston TPP type | [PDF](https://lanjingchemical.com/tds.php?grade=AO-TPP&mode=view) |
 | [AO-B215](https://lanjingchemical.com/products/blends/ao-b215/) | Antioxidant Blends | `31570-04-4, 6683-19-8` | Irganox B 215 type, Songnox 21B type | On request |
 | [AO-B900](https://lanjingchemical.com/products/blends/ao-b900/) | Antioxidant Blends | `31570-04-4, 2082-79-3` | Irganox B 900 type, Songnox 90B type | On request |
 | [UV-531](https://lanjingchemical.com/products/uv-absorbers/uv-531/) | UV Absorbers | `1843-05-6` | Chimassorb 81 type, Cyasorb UV-531 type | [PDF](https://lanjingchemical.com/tds.php?grade=UV-531&mode=view) |
@@ -70,6 +71,7 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https
 | [HALS-783](https://lanjingchemical.com/products/hals/hals-783/) | HALS & NOR-HALS | `65447-77-0; 70624-18-9 / 71878-19-8` | Tinuvin 783 type, Songlight 7830 type | [PDF](https://lanjingchemical.com/tds.php?grade=HALS-783&mode=view) |
 | [HALS-2020](https://lanjingchemical.com/products/hals/hals-2020/) | HALS & NOR-HALS | `192268-64-7` | Chimassorb 2020 type, Songlight 2020 type | [PDF](https://lanjingchemical.com/tds.php?grade=HALS-2020&mode=view) |
 | [HALS-123](https://lanjingchemical.com/products/hals/hals-123/) | HALS & NOR-HALS | `129757-67-1` | Tinuvin 123 type, NOR-HALS 123 | On request |
+| [HALS-3529](https://lanjingchemical.com/products/hals/hals-3529/) | HALS & NOR-HALS | `193098-40-7` | Cyasorb UV-3529 type, UV-3529 | [PDF](https://lanjingchemical.com/tds.php?grade=HALS-3529&mode=view) |
 | [DBDPE](https://lanjingchemical.com/products/flame-retardants/dbdpe/) | Flame Retardants | `84852-53-9` | Saytex 8010 type, FR-1410 type | [PDF](https://lanjingchemical.com/tds.php?grade=DBDPE&mode=view) |
 | [FR-245](https://lanjingchemical.com/products/flame-retardants/fr-245/) | Flame Retardants | `25713-60-4` | FR-245, Tris(tribromophenyl) cyanurate | [PDF](https://lanjingchemical.com/tds.php?grade=FR-245&mode=view) |
 | [FR-370](https://lanjingchemical.com/products/flame-retardants/fr-370/) | Flame Retardants | `19186-97-1` | FR-370, TBNPA phosphate | [PDF](https://lanjingchemical.com/tds.php?grade=FR-370&mode=view) |
@@ -88,6 +90,8 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https
 | [DMDPB](https://lanjingchemical.com/products/flame-retardants/dmdpb/) | Flame Retardants | `1889-67-4` | Perkadox 30 type, CCDFB | On request |
 | [BR-SBS](https://lanjingchemical.com/products/flame-retardants/br-sbs/) | Flame Retardants | `1195978-93-8` | Emerald Innovation 3000 type, Polymeric FR (HBCD replacement) | [PDF](https://lanjingchemical.com/tds.php?grade=BR-SBS&mode=view) |
 | [HPCTP](https://lanjingchemical.com/products/flame-retardants/hpctp/) | Flame Retardants | `1184-10-7` | SPB-100 type, Rabitle FP-110 type | [PDF](https://lanjingchemical.com/tds.php?grade=HPCTP&mode=view) |
+| [PAPP](https://lanjingchemical.com/products/flame-retardants/papp/) | Flame Retardants | `66034-17-1` | Piperazine Pyrophosphate, PAPP halogen-free FR | [PDF](https://lanjingchemical.com/tds.php?grade=PAPP&mode=view) |
+| [TPP](https://lanjingchemical.com/products/flame-retardants/tpp/) | Flame Retardants | `115-86-6` | FR-TPP, Triphenyl phosphate | [PDF](https://lanjingchemical.com/tds.php?grade=TPP&mode=view) |
 | [NA21](https://lanjingchemical.com/products/nucleating-agents/na21/) | Nucleating Agents | `151841-65-5` | ADK STAB NA-21 type, NA-21 | On request |
 | [3988](https://lanjingchemical.com/products/nucleating-agents/3988/) | Nucleating Agents | `135861-56-2` | Millad 3988 type, DMDBS | On request |
 | [OB](https://lanjingchemical.com/products/optical-brighteners/ob/) | Optical Brighteners | `7128-64-5` | Uvitex OB type, Benetex OB type | [PDF](https://lanjingchemical.com/tds.php?grade=OB&mode=view) |
@@ -100,7 +104,7 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https
 ## Trademark, Regulatory & Qualification Notice
 Commercial trade names (e.g., Irganox, Irgafos, Tinuvin, Chimassorb, Songnox, Saytex, Exolit, Melapur, Millad, Uvitex) are trademarks of their respective owners and are listed strictly for technical CAS cross-reference lookup. Always verify grade-specific TDS/COA and conduct controlled compound trials.
 
-For European inquiries, EU REACH coverage availability is confirmed during quotation; specific manufacturer, Only Representative (OR) and registration details are supplied as qualification or orders progress. Note: Copper(I) iodide (CuI, CAS 7681-65-4) and Potassium bromide (KBr, CAS 7758-02-3) are supplied without supplier EU REACH registration and are intended for non-EU markets or buyer-registered / <1 MT/yr imports.
+For European inquiries, EU REACH coverage availability is confirmed during quotation; specific manufacturer, Only Representative (OR) and registration details are supplied as qualification or orders progress.
 
 ## License
 Dataset published under Creative Commons Attribution 4.0 International (CC-BY-4.0). Attribution: Qingdao Lanjing Chemical Co., Ltd (https://lanjingchemical.com/tools/).

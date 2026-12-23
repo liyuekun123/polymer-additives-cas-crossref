@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_date": "2026-12-17",
+  "updated_date": "2026-12-22",
   "publisher": {
     "name": "Qingdao Lanjing Chemical Co., Ltd",
     "name_zh": "青岛澜晶化学有限公司",
@@ -31,11 +31,8 @@
     "official_corporate_video": "https://www.youtube.com/watch?v=nYTmT0XoSQc",
     "open_dataset_repo": "https://github.com/liyuekun123/polymer-additives-cas-crossref",
     "huggingface_dataset": "https://huggingface.co/datasets/lanjingchemical/polymer-additives-cas-crossref",
-    "eu_reach_note": "For European inquiries, EU REACH coverage availability is confirmed during quotation; specific manufacturer, Only Representative (OR) and registration details are supplied as qualification or orders progress. Note: Copper(I) iodide (CuI, CAS 7681-65-4) and Potassium bromide (KBr, CAS 7758-02-3) are supplied without supplier EU REACH registration and are intended for non-EU markets or buyer-registered / <1 MT/yr imports.",
-    "non_eu_reach_grades": [
-      "CUI",
-      "KBR"
-    ]
+    "eu_reach_note": "For European inquiries, EU REACH coverage availability is confirmed during quotation; specific manufacturer, Only Representative (OR) and registration details are supplied as qualification or orders progress.",
+    "non_eu_reach_grades": []
   },
   "disclaimer": "Commercial trade names (e.g., Irganox, Irgafos, Tinuvin, Chimassorb, Songnox, Saytex, Exolit, Melapur, Millad, Uvitex) are trademarks of their respective owners and are listed strictly for technical CAS cross-reference lookup. Always verify grade-specific TDS/COA and conduct controlled compound trials.",
   "tools": [
@@ -167,8 +164,8 @@
     }
   ],
   "counts": {
-    "verified_grades": 55,
-    "published_english_tds": 44,
+    "verified_grades": 59,
+    "published_english_tds": 48,
     "regulatory_candidates": 21,
     "formulation_playbooks": 14,
     "troubleshooting_cases": 10,
@@ -408,6 +405,32 @@
       "tds_available": false,
       "tds_view_url": null,
       "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "AO-TPP",
+      "cas": "101-02-0",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Aryl phosphite secondary antioxidant & chelating agent (Triphenyl phosphite)",
+      "market_references": [
+        "Triphenyl phosphite",
+        "Weston TPP type",
+        "Doverphos 10 type"
+      ],
+      "typical_resins": [
+        "PVC",
+        "PE",
+        "PP",
+        "ABS",
+        "SBS",
+        "Polyester"
+      ],
+      "coa_checkpoints": "Assay (>=99.0%), APHA color (<=50), acid value (<=0.50 mg KOH/g), P content (9.6%–10.4%), freezing point (19–24 °C)",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-tpp/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=AO-TPP&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=AO-TPP&mode=download",
       "technical_guide_url": null
     },
     {
@@ -924,6 +947,31 @@
       "technical_guide_url": "https://lanjingchemical.com/insights/nor-hals-123-vs-hals-770-944-622-tds-guide/"
     },
     {
+      "grade": "HALS-3529",
+      "cas": "193098-40-7",
+      "family_slug": "hals",
+      "family_label": "HALS & NOR-HALS",
+      "chemistry_class": "High-molecular-weight polymeric hindered amine light stabilizer (methylated triazine-morpholine HALS)",
+      "market_references": [
+        "Cyasorb UV-3529 type",
+        "UV-3529",
+        "SaboStab UV 3529 type"
+      ],
+      "typical_resins": [
+        "PE",
+        "PP",
+        "Agro-Film",
+        "Artificial Turf",
+        "Polyolefins"
+      ],
+      "coa_checkpoints": "Melting range (95–120 °C), loss on drying (<=0.5%), clear toluene solubility, low volatility, MW ~1700 ± 10%",
+      "product_url": "https://lanjingchemical.com/products/hals/hals-3529/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=HALS-3529&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=HALS-3529&mode=download",
+      "technical_guide_url": null
+    },
+    {
       "grade": "DBDPE",
       "cas": "84852-53-9",
       "family_slug": "flame-retardants",
@@ -1361,11 +1409,64 @@
         "PA",
         "Epoxy"
       ],
-      "coa_checkpoints": "Halogen-free high-temp P-N synergy, melting range (110–114 °C), low hydrolyzable chlorine",
+      "coa_checkpoints": "Halogen-free high-temp P-N synergy, melting range (111–114 °C), low hydrolyzable chlorine",
       "product_url": "https://lanjingchemical.com/products/flame-retardants/hpctp/",
       "tds_available": true,
       "tds_view_url": "https://lanjingchemical.com/tds.php?grade=HPCTP&mode=view",
       "tds_download_url": "https://lanjingchemical.com/tds.php?grade=HPCTP&mode=download",
+      "technical_guide_url": null
+    },
+    {
+      "grade": "PAPP",
+      "cas": "66034-17-1",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Halogen-free intumescent P-N flame retardant (Piperazine Pyrophosphate)",
+      "market_references": [
+        "Piperazine Pyrophosphate",
+        "PAPP halogen-free FR",
+        "Intumescent P-N FR (MPP synergist)"
+      ],
+      "typical_resins": [
+        "PP",
+        "PE",
+        "Polyolefins",
+        "Elastomers",
+        "Cable",
+        "Engineering Plastics"
+      ],
+      "coa_checkpoints": "P content (22–25%), N content (9.0–12%), moisture (<=0.5%), pH (3.0–4.0), decomposition temp (>=270 °C), D50 (6–10 μm)",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/papp/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=PAPP&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=PAPP&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/halogen-free-flame-retardants-adp-app-mca-mpp-guide/"
+    },
+    {
+      "grade": "TPP",
+      "cas": "115-86-6",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Halogen-free aryl phosphate flame retardant plasticizer (Triphenyl phosphate / FR-TPP)",
+      "market_references": [
+        "FR-TPP",
+        "Triphenyl phosphate",
+        "Disflamoll TP type",
+        "Reofos TPP type"
+      ],
+      "typical_resins": [
+        "PPO",
+        "Phenolic Laminates",
+        "CCL",
+        "PVC",
+        "Cellulose",
+        "Rubber"
+      ],
+      "coa_checkpoints": "Content (>=99.0 wt.%), acid value (<=0.1 mg KOH/g), water (<=0.1 wt.%), free phenol (<=200 ppm), melting point (48–50 °C), APHA (<=80)",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/tpp/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=TPP&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=TPP&mode=download",
       "technical_guide_url": null
     },
     {
