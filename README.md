@@ -1,6 +1,6 @@
 # Polymer Additives CAS Cross-Reference & Regulatory Alternatives Dataset
 
-Open-access structured reference dataset covering **59 polymer additive grades** (48 with direct English TDS PDF links), **21 EU UV-328 / DBDPE / halogen-free screening candidates**, and **14 synergistic formulation playbooks**.
+Open-access structured reference dataset covering **60 polymer additive grades** (49 with direct English TDS PDF links), **21 EU UV-328 / DBDPE / halogen-free screening candidates**, and **14 synergistic formulation playbooks**.
 
 Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https://lanjingchemical.com/)).
 
@@ -63,6 +63,7 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https
 | [UV-P](https://lanjingchemical.com/products/uv-absorbers/uv-p/) | UV Absorbers | `2440-22-4` | Tinuvin P type, Songsorb 1000 type | [PDF](https://lanjingchemical.com/tds.php?grade=UV-P&mode=view) |
 | [UV-1577](https://lanjingchemical.com/products/uv-absorbers/uv-1577/) | UV Absorbers | `147315-50-2` | Tinuvin 1577 type, Cyasorb UV-1164 alternative | On request |
 | [UV-1130](https://lanjingchemical.com/products/uv-absorbers/uv-1130/) | UV Absorbers | `104810-48-2; 104810-47-1; 25322-68-3` | Tinuvin 1130 type, Songsorb CS 1130 type | On request |
+| [UV-2908](https://lanjingchemical.com/products/uv-absorbers/uv-2908/) | UV Absorbers | `67845-93-6` | Cyasorb UV-2908 type, Chiguard 2908 type | [PDF](https://lanjingchemical.com/tds.php?grade=UV-2908&mode=view) |
 | [HALS-770](https://lanjingchemical.com/products/hals/hals-770/) | HALS & NOR-HALS | `52829-07-9` | Tinuvin 770 type, Songlight 7700 type | [PDF](https://lanjingchemical.com/tds.php?grade=HALS-770&mode=view) |
 | [HALS-944](https://lanjingchemical.com/products/hals/hals-944/) | HALS & NOR-HALS | `70624-18-9 / 71878-19-8` | Chimassorb 944 type, Songlight 9440 type | [PDF](https://lanjingchemical.com/tds.php?grade=HALS-944&mode=view) |
 | [HALS-622](https://lanjingchemical.com/products/hals/hals-622/) | HALS & NOR-HALS | `65447-77-0` | Tinuvin 622 type, Songlight 6220 type | [PDF](https://lanjingchemical.com/tds.php?grade=HALS-622&mode=view) |

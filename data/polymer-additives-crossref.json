@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_date": "2026-12-22",
+  "updated_date": "2026-12-23",
   "publisher": {
     "name": "Qingdao Lanjing Chemical Co., Ltd",
     "name_zh": "青岛澜晶化学有限公司",
@@ -164,8 +164,8 @@
     }
   ],
   "counts": {
-    "verified_grades": 59,
-    "published_english_tds": 48,
+    "verified_grades": 60,
+    "published_english_tds": 49,
     "regulatory_candidates": 21,
     "formulation_playbooks": 14,
     "troubleshooting_cases": 10,
@@ -739,6 +739,33 @@
       "technical_guide_url": null
     },
     {
+      "grade": "UV-2908",
+      "cas": "67845-93-6",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Benzoate-type UV absorber & free-radical scavenger (Hexadecyl 3,5-di-tert-butyl-4-hydroxybenzoate)",
+      "market_references": [
+        "Cyasorb UV-2908 type",
+        "Chiguard 2908 type",
+        "Hexadecyl 3,5-di-tert-butyl-4-hydroxybenzoate"
+      ],
+      "typical_resins": [
+        "PP",
+        "PE",
+        "Polyolefins",
+        "PET",
+        "PBT",
+        "PC",
+        "PVC"
+      ],
+      "coa_checkpoints": "Assay (>=98.5%), melting range (59–64 °C), transmittance 460/500 nm (>=97%/98%), loss on drying (<=0.5%), HALS synergy",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-2908/",
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=UV-2908&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=UV-2908&mode=download",
+      "technical_guide_url": "https://lanjingchemical.com/insights/uv-absorbers-selection-guide-uv329-uv234-uv531-uvp/"
+    },
+    {
       "grade": "HALS-770",
       "cas": "52829-07-9",
       "family_slug": "hals",
@@ -1167,7 +1194,7 @@
       "tds_available": true,
       "tds_view_url": "https://lanjingchemical.com/tds.php?grade=ADP&mode=view",
       "tds_download_url": "https://lanjingchemical.com/tds.php?grade=ADP&mode=download",
-      "technical_guide_url": "https://lanjingchemical.com/insights/uv-328-and-dbdpe-regulatory-transition-guide/"
+      "technical_guide_url": "https://lanjingchemical.com/insights/halogen-free-flame-retardants-adp-app-mca-mpp-guide/"
     },
     {
       "grade": "APP",
@@ -1192,7 +1219,7 @@
       "tds_available": true,
       "tds_view_url": "https://lanjingchemical.com/tds.php?grade=APP&mode=view",
       "tds_download_url": "https://lanjingchemical.com/tds.php?grade=APP&mode=download",
-      "technical_guide_url": null
+      "technical_guide_url": "https://lanjingchemical.com/insights/halogen-free-flame-retardants-adp-app-mca-mpp-guide/"
     },
     {
       "grade": "BDP",
@@ -1243,7 +1270,7 @@
       "tds_available": true,
       "tds_view_url": "https://lanjingchemical.com/tds.php?grade=MCA&mode=view",
       "tds_download_url": "https://lanjingchemical.com/tds.php?grade=MCA&mode=download",
-      "technical_guide_url": null
+      "technical_guide_url": "https://lanjingchemical.com/insights/halogen-free-flame-retardants-adp-app-mca-mpp-guide/"
     },
     {
       "grade": "MPP",
@@ -1268,7 +1295,7 @@
       "tds_available": true,
       "tds_view_url": "https://lanjingchemical.com/tds.php?grade=MPP&mode=view",
       "tds_download_url": "https://lanjingchemical.com/tds.php?grade=MPP&mode=download",
-      "technical_guide_url": null
+      "technical_guide_url": "https://lanjingchemical.com/insights/halogen-free-flame-retardants-adp-app-mca-mpp-guide/"
     },
     {
       "grade": "TDCPP",
@@ -1414,7 +1441,7 @@
       "tds_available": true,
       "tds_view_url": "https://lanjingchemical.com/tds.php?grade=HPCTP&mode=view",
       "tds_download_url": "https://lanjingchemical.com/tds.php?grade=HPCTP&mode=download",
-      "technical_guide_url": null
+      "technical_guide_url": "https://lanjingchemical.com/insights/halogen-free-flame-retardants-adp-app-mca-mpp-guide/"
     },
     {
       "grade": "PAPP",
