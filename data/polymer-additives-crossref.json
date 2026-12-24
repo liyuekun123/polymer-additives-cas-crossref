@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_date": "2026-12-23",
+  "updated_date": "2026-12-24",
   "publisher": {
     "name": "Qingdao Lanjing Chemical Co., Ltd",
     "name_zh": "青岛澜晶化学有限公司",
@@ -165,12 +165,362 @@
   ],
   "counts": {
     "verified_grades": 60,
-    "published_english_tds": 49,
+    "published_english_tds": 51,
     "regulatory_candidates": 21,
     "formulation_playbooks": 14,
     "troubleshooting_cases": 10,
-    "equivalent_guides": 16
+    "equivalent_guides": 16,
+    "regional_hubs": 7
   },
+  "regional_hubs": [
+    {
+      "code": "tr",
+      "lang": "tr",
+      "lang_label": "Türkçe",
+      "url": "https://lanjingchemical.com/tools/equivalents/tr/",
+      "seo_title": "Polimer Katkı Maddeleri Muadil & CAS Rehberi (Irganox, Tinuvin, Exolit) | Lanjing",
+      "h1": "Polimer Katkı Maddeleri Muadil ve CAS Karşılaştırma Rehberi (Türkiye)",
+      "market_focus": "Turkey & EU-bound polyolefin, masterbatch, PVC, and coatings compounders",
+      "destination_ports": [
+        "Istanbul",
+        "Izmir",
+        "Mersin"
+      ],
+      "trade_certificates": [
+        "EU REACH coverage availability confirmed during quotation",
+        "Pre-shipment shipped-batch COA & English TDS / GHS SDS",
+        "Separated Non-DG and Class 9 (e.g., HALS-770) ocean freight options"
+      ],
+      "trial_order_policy": "1-2 MT LCL trial orders (palletized 25 kg bags or 500 kg jumbo bags) or 500 kg-5 MT mixed-SKU FCL consolidation from Qingdao Port (no 16-20 MT single-grade FCL minimum).",
+      "transit_note": "Direct Qingdao export lane to Istanbul, Izmir and Mersin with flexible T/T terms.",
+      "featured_grades": [
+        "AO-1010",
+        "AO-168",
+        "UV-234",
+        "UV-329",
+        "UV-531",
+        "HALS-783",
+        "HALS-123",
+        "DBDPE",
+        "ADP",
+        "3988"
+      ],
+      "trade_panel_highlights": [
+        {
+          "badge": "EU REACH · Non-DG / Sınıf 9",
+          "title": "AB İhracatına Uygun Dokümantasyon ve Ayrıştırılmış Yükleme",
+          "meta": "AB’ye ihraç edilen kompaund ve masterbatch hatları için şeffaf uyum"
+        },
+        {
+          "badge": "1–2 MT LCL · Karma FCL",
+          "title": "Esnek Deneme Siparişi ve Çoklu Ürün Konsolidasyonu",
+          "meta": "İlk siparişte 16–20 MT tek ürün FCL zorunluluğu yok"
+        },
+        {
+          "badge": "CIF İstanbul · İzmir · Mersin",
+          "title": "Qingdao’dan Hızlı Sevkiyat ve Parti Bazlı Kalite Kontrolü",
+          "meta": "Çin’deki nitelikli üretim hatlarıyla doğrudan tedarik bağlantısı"
+        }
+      ]
+    },
+    {
+      "code": "vi",
+      "lang": "vi",
+      "lang_label": "Tiếng Việt",
+      "url": "https://lanjingchemical.com/tools/equivalents/vi/",
+      "seo_title": "Bảng Tra Cứu Tương Đương Phụ Gia Nhựa & Mã CAS (Irganox, Tinuvin, Exolit) | Lanjing",
+      "h1": "Bảng Tra Cứu Mã CAS & Tương Đương Phụ Gia Nhựa (Việt Nam)",
+      "market_focus": "Vietnam & ASEAN PE/PP film, woven raffia, masterbatch, cable, and injection-molding factories",
+      "destination_ports": [
+        "Hai Phong",
+        "Cat Lai (Ho Chi Minh City)"
+      ],
+      "trade_certificates": [
+        "C/O Form E (ACFTA preferential import tariff certificate)",
+        "Pre-shipment shipped-batch COA (e.g., AO-168 Free 2,4-DTBP <= 0.20%, Acid Value <= 0.30 mg KOH/g)",
+        "English TDS & GHS SDS"
+      ],
+      "trial_order_policy": "1-2 MT LCL trial orders or 500 kg-5 MT mixed-SKU consolidation from Qingdao Port (no 16-20 MT single-grade FCL minimum).",
+      "transit_note": "Fast 5-10 day sea transit from Qingdao Port to Hai Phong and Cat Lai.",
+      "featured_grades": [
+        "AO-1010",
+        "AO-168",
+        "UV-234",
+        "UV-329",
+        "UV-531",
+        "HALS-783",
+        "HALS-123",
+        "DBDPE",
+        "ADP",
+        "3988"
+      ],
+      "trade_panel_highlights": [
+        {
+          "badge": "C/O Form E · ACFTA",
+          "title": "Ưu Đãi Thuế Nhập Khẩu & Bộ Chứng Từ Đầy Đủ",
+          "meta": "Giảm chi phí thuế nhập khẩu · Hải quan Việt Nam thông quan nhanh"
+        },
+        {
+          "badge": "Đơn Thử 1–2 MT (LCL)",
+          "title": "Linh Hoạt Đơn Thử Nghiệm & Gom Nhiều Mã",
+          "meta": "Không bắt buộc đặt đủ 16–20 MT FCL ngay từ lô đầu"
+        },
+        {
+          "badge": "CIF Hải Phòng · Cát Lái",
+          "title": "Lịch Tàu Nhanh Từ Thanh Đảo & Thanh Toán Linh Hoạt",
+          "meta": "Kết nối trực tiếp nguồn nhà máy Trung Quốc · Kiểm soát COA từng lô"
+        }
+      ]
+    },
+    {
+      "code": "ru",
+      "lang": "ru",
+      "lang_label": "Русский",
+      "url": "https://lanjingchemical.com/tools/equivalents/ru/",
+      "seo_title": "Аналоги полимерных добавок по CAS (Irganox, Tinuvin, Millad 3988, Exolit) | Lanjing",
+      "h1": "Справочник аналогов полимерных добавок по CAS (СНГ / Центральная Азия)",
+      "market_focus": "CIS & Central Asia (Uzbekistan, Kazakhstan, Russia & Eurasian compounders) PE/PP film, pipe, transparent PP, and masterbatch converters",
+      "destination_ports": [
+        "FOB Qingdao",
+        "Khorgos / Alashankou / Kashgar designated cargo consolidation warehouses",
+        "Road & rail delivery to Tashkent and Almaty"
+      ],
+      "trade_certificates": [
+        "Shipped-batch COA with critical pre-shipment checks (e.g., AO-168 Free 2,4-DTBP <= 0.20%)",
+        "English TDS & GHS SDS",
+        "CIS customs clearance document set"
+      ],
+      "trial_order_policy": "1-2 MT trial orders, 500 kg-5 MT mixed-SKU consolidation, and 200 g-1 kg lab samples (no 16-20 MT single-grade FCL minimum).",
+      "transit_note": "FOB Qingdao ocean shipping or direct handover to buyer-designated Khorgos / Alashankou / Kashgar cargo warehouses for Tashkent & Almaty.",
+      "featured_grades": [
+        "AO-1010",
+        "AO-168",
+        "3988",
+        "HALS-783",
+        "HALS-123",
+        "UV-234",
+        "UV-329",
+        "UV-531",
+        "DBDPE",
+        "ADP"
+      ],
+      "trade_panel_highlights": [
+        {
+          "badge": "COA Партии · Документы СНГ",
+          "title": "Полный Пакет Для Таможенного Оформления",
+          "meta": "Контроль критических норм до отгрузки (напр. AO-168 Free 2,4-DTBP ≤ 0,20%)"
+        },
+        {
+          "badge": "Пробный Заказ 1–2 т · Сборный Груз",
+          "title": "Микс Марок От 500 кг и Образцы 200 г–1 кг",
+          "meta": "Не требуется сразу заказывать 16–20 тонн одной позиции"
+        },
+        {
+          "badge": "FOB Циндао · Авто / Ж/Д в СНГ",
+          "title": "Передача На Склад Карго и Доставка в Ташкент / Алматы",
+          "meta": "Прямые партнерские производства в Китае · Гибкие условия T/T"
+        }
+      ]
+    },
+    {
+      "code": "es",
+      "lang": "es",
+      "lang_label": "Español",
+      "url": "https://lanjingchemical.com/tools/equivalents/es/",
+      "seo_title": "Equivalentes de Aditivos Poliméricos por CAS (Irganox, Tinuvin, Exolit) | Lanjing",
+      "h1": "Guía de Equivalentes de Aditivos Poliméricos por CAS (España y LATAM)",
+      "market_focus": "Spain & Latin America (Mexico, Peru, Argentina, Colombia, Chile) plastics compounders, agricultural film, cable, and packaging producers",
+      "destination_ports": [
+        "Valencia",
+        "Veracruz",
+        "Callao",
+        "Buenos Aires"
+      ],
+      "trade_certificates": [
+        "EU REACH coverage confirmed during quotation (Spain/EU shipments)",
+        "Batch-traceable COA with pre-shipment technical verification",
+        "English TDS & GHS SDS for Spain and LATAM customs"
+      ],
+      "trial_order_policy": "1-2 MT LCL trial orders or 500 kg-5 MT mixed-SKU FCL consolidation from Qingdao Port to limit working-capital exposure on long ocean transits.",
+      "transit_note": "Direct Qingdao sea freight to Valencia, Veracruz, Callao and Buenos Aires with flexible T/T terms.",
+      "featured_grades": [
+        "AO-1010",
+        "AO-168",
+        "UV-234",
+        "UV-329",
+        "UV-531",
+        "HALS-783",
+        "HALS-123",
+        "DBDPE",
+        "ADP",
+        "3988"
+      ],
+      "trade_panel_highlights": [
+        {
+          "badge": "EU REACH · Aduanas LATAM",
+          "title": "Documentación Completa para España y Latinoamérica",
+          "meta": "Trazabilidad por número de lote · Verificación técnica previa al embarque"
+        },
+        {
+          "badge": "Prueba 1–2 MT (LCL) · FCL Mixto",
+          "title": "Menor Riesgo Financiero en Tránsitos Marítimos Largos",
+          "meta": "Sin obligación de pedir 16–20 MT FCL en su primer lote de homologación"
+        },
+        {
+          "badge": "CIF Valencia · Veracruz · Callao · Buenos Aires",
+          "title": "Embarques Directos desde Qingdao y Pago T/T Flexible",
+          "meta": "Alianza directa con plantas calificadas en China · Control de COA lote a lote"
+        }
+      ]
+    },
+    {
+      "code": "id",
+      "lang": "id",
+      "lang_label": "Bahasa Indonesia",
+      "url": "https://lanjingchemical.com/tools/equivalents/id/",
+      "seo_title": "Padanan Aditif Polimer & CAS (Irganox, Irgafos, Tinuvin, Millad) | Lanjing",
+      "h1": "Panduan Padanan Aditif Polimer & Nomor CAS — Irganox, Irgafos, Tinuvin, Millad (Indonesia)",
+      "market_focus": "Indonesia PE/PP film, woven raffia, masterbatch, rigid PVC, and transparent PP packaging factories",
+      "destination_ports": [
+        "Tanjung Priok (Jakarta)",
+        "Tanjung Perak (Surabaya)"
+      ],
+      "trade_certificates": [
+        "SKA / C/O Form E (ACFTA preferential import tariff certificate)",
+        "Pre-shipment shipped-batch COA",
+        "English TDS & GHS SDS"
+      ],
+      "trial_order_policy": "1-2 MT LCL trial orders or 500 kg-5 MT mixed-SKU consolidation from Qingdao Port (no 16-20 MT single-grade FCL minimum).",
+      "transit_note": "Fast 10-14 day ocean transit from Qingdao Port to Tanjung Priok (Jakarta) and Tanjung Perak (Surabaya).",
+      "featured_grades": [
+        "AO-1010",
+        "AO-168",
+        "UV-531",
+        "HALS-783",
+        "3988",
+        "UV-329",
+        "UV-234",
+        "HALS-123",
+        "DBDPE",
+        "ADP"
+      ],
+      "trade_panel_highlights": [
+        {
+          "badge": "SKA · C/O Form E (ACFTA)",
+          "title": "Fasilitas Tarif Bea Masuk & Dokumen Impor Lengkap",
+          "meta": "Memperlancar kepabeanan Indonesia & menekan biaya bea masuk impor"
+        },
+        {
+          "badge": "Order Coba 1–2 MT · Mixed FCL",
+          "title": "Mulai Fleksibel 1–2 MT LCL atau Konsolidasi 500 kg–5 MT",
+          "meta": "Tanpa keharusan membeli 16–20 MT FCL satu jenis di pengiriman pertama"
+        },
+        {
+          "badge": "CIF Tanjung Priok · Tanjung Perak",
+          "title": "Pelayaran Cepat Qingdao → Jakarta / Surabaya (10–14 Hari)",
+          "meta": "Eksportir spesialis terhubung langsung ke lini produksi terkualifikasi di Tiongkok"
+        }
+      ]
+    },
+    {
+      "code": "th",
+      "lang": "th",
+      "lang_label": "ภาษาไทย",
+      "url": "https://lanjingchemical.com/tools/equivalents/th/",
+      "seo_title": "เทียบเท่าสารเติมแต่งพลาสติก CAS (Irganox, Irgafos, Tinuvin) | Lanjing",
+      "h1": "ตารางเทียบเท่าสารเติมแต่งพลาสติกตามหมายเลข CAS — Irganox, Irgafos, Tinuvin, Exolit, Millad (ประเทศไทย)",
+      "market_focus": "Thailand automotive, E&E (UL 94 V-0 halogen-free PA66/PBT), packaging, and agricultural film converters",
+      "destination_ports": [
+        "Laem Chabang",
+        "Bangkok Port (PAT)"
+      ],
+      "trade_certificates": [
+        "C/O Form E (ACFTA preferential import tariff certificate)",
+        "UL 94 V-0 & EU export compliance documentation support",
+        "Pre-shipment shipped-batch COA & English TDS / GHS SDS"
+      ],
+      "trial_order_policy": "1-2 MT LCL trial orders or 500 kg-5 MT mixed-SKU consolidation from Qingdao Port (no 16-20 MT single-grade FCL minimum).",
+      "transit_note": "Fast 7-10 day sea transit from Qingdao Port to Laem Chabang and Bangkok Port (PAT).",
+      "featured_grades": [
+        "AO-1010",
+        "AO-168",
+        "ADP",
+        "UV-234",
+        "UV-329",
+        "HALS-783",
+        "HALS-123",
+        "UV-531",
+        "3988",
+        "DBDPE"
+      ],
+      "trade_panel_highlights": [
+        {
+          "badge": "C/O Form E · UL 94 V-0 / EU",
+          "title": "สิทธิประโยชน์ภาษี ACFTA และเอกสารรองรับการส่งออก",
+          "meta": "ลดต้นทุนภาษีนำเข้าและรองรับมาตรฐานส่งออกยานยนต์และ E&E"
+        },
+        {
+          "badge": "สั่งทดลอง 1–2 MT · รวมหลายเกรด",
+          "title": "ยืดหยุ่นตั้งแต่ 1–2 ตัน LCL หรือรวมตู้ 500 กก.–5 ตัน",
+          "meta": "ไม่ต้องสั่ง 16–20 ตันเต็มตู้ตั้งแต่รอบทดลองแรก"
+        },
+        {
+          "badge": "CIF แหลมฉบัง · ท่าเรือกรุงเทพ (PAT)",
+          "title": "ระยะเวลาเดินเรือเร็ว ชิงเต่า → แหลมฉบัง 7–10 วัน",
+          "meta": "ผู้ส่งออกเฉพาะทางเชื่อมตรงกับสายการผลิตที่ได้มาตรฐานในจีน · ตรวจ COA ทุกล็อต"
+        }
+      ]
+    },
+    {
+      "code": "pt",
+      "lang": "pt",
+      "lang_label": "Português (BR)",
+      "url": "https://lanjingchemical.com/tools/equivalents/pt/",
+      "seo_title": "Equivalentes de Aditivos para Polímeros CAS (Irganox, Tinuvin) | Lanjing",
+      "h1": "Guia de Equivalentes de Aditivos para Polímeros por CAS — Irganox, Irgafos, Tinuvin, Millad (Brasil)",
+      "market_focus": "Brazil & Mercosur agricultural/greenhouse film (including NOR-HALS 123), polyolefin compounding, masterbatch, and rigid PVC factories",
+      "destination_ports": [
+        "Santos",
+        "Itajaí",
+        "Paranaguá"
+      ],
+      "trade_certificates": [
+        "Complete homologation & customs dossier (English TDS, GHS SDS, batch-traceable COA)",
+        "Reinforced maritime export palletization"
+      ],
+      "trial_order_policy": "500 kg-5 MT mixed-SKU FCL consolidation (diluting fixed customs broker costs) or 1-2 MT LCL trial orders from Qingdao Port.",
+      "transit_note": "Direct Qingdao ocean freight to Santos, Itajaí and Paranaguá.",
+      "featured_grades": [
+        "AO-1010",
+        "AO-168",
+        "HALS-783",
+        "HALS-123",
+        "UV-531",
+        "UV-234",
+        "UV-329",
+        "3988",
+        "ADP",
+        "DBDPE"
+      ],
+      "trade_panel_highlights": [
+        {
+          "badge": "FCL Misto 500 kg–5 MT · LCL",
+          "title": "Diluição de Custos Aduaneiros e Documentação em Um Só Embarque",
+          "meta": "Reduz custo fixo de despachante e evita imobilizar capital em 16–20 MT de um único item"
+        },
+        {
+          "badge": "TDS · GHS SDS · COA de Lote",
+          "title": "Pacote Documental Completo para Homologação e Desembaraço",
+          "meta": "Rastreabilidade por lote · Verificação técnica de parâmetros críticos pré-embarque"
+        },
+        {
+          "badge": "CIF Santos · Itajaí · Paranaguá",
+          "title": "Embarques Diretos de Qingdao com Embalagem Marítima Reforçada",
+          "meta": "Exportador especializado conectado diretamente a linhas de produção qualificadas na China"
+        }
+      ]
+    }
+  ],
   "grades": [
     {
       "grade": "AO-1010",
@@ -709,9 +1059,9 @@
       ],
       "coa_checkpoints": "Very low volatility for polycarbonate/polyester extrusion, melting range (147–151 °C), transmittance",
       "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-1577/",
-      "tds_available": false,
-      "tds_view_url": null,
-      "tds_download_url": null,
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=UV-1577&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=UV-1577&mode=download",
       "technical_guide_url": null
     },
     {
@@ -968,9 +1318,9 @@
       ],
       "coa_checkpoints": "Non-basic N-OR chemistry resists acid catalysts, halogenated FRs and sulfur pesticides",
       "product_url": "https://lanjingchemical.com/products/hals/hals-123/",
-      "tds_available": false,
-      "tds_view_url": null,
-      "tds_download_url": null,
+      "tds_available": true,
+      "tds_view_url": "https://lanjingchemical.com/tds.php?grade=HALS-123&mode=view",
+      "tds_download_url": "https://lanjingchemical.com/tds.php?grade=HALS-123&mode=download",
       "technical_guide_url": "https://lanjingchemical.com/insights/nor-hals-123-vs-hals-770-944-622-tds-guide/"
     },
     {

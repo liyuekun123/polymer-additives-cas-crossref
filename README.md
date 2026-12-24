@@ -1,6 +1,6 @@
 # Polymer Additives CAS Cross-Reference & Regulatory Alternatives Dataset
 
-Open-access structured reference dataset covering **60 polymer additive grades** (49 with direct English TDS PDF links), **21 EU UV-328 / DBDPE / halogen-free screening candidates**, and **14 synergistic formulation playbooks**.
+Open-access structured reference dataset covering **60 polymer additive grades** (51 with direct English TDS PDF links), **21 EU UV-328 / DBDPE / halogen-free screening candidates**, **14 synergistic formulation playbooks**, and **7 regional multilingual export hubs** (TR, VI, RU, ES, ID, TH, PT).
 
 Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https://lanjingchemical.com/)).
 
@@ -31,8 +31,20 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https
 - [Melapur 200 Equivalent (`MPP`)](https://lanjingchemical.com/tools/equivalents/melapur-200/)
 - [Millad 3988 Equivalent (`3988`)](https://lanjingchemical.com/tools/equivalents/millad-3988/)
 
+## Regional Multilingual Equivalent Hubs & Export Lanes (7 Markets)
+
+| Market / Language | Hub Page | Destination Ports / Lanes | Key Certificates & Compliance | Trial / Consolidation Policy |
+|---|---|---|---|---|
+| **Türkçe** (`tr`) | [Open Hub](https://lanjingchemical.com/tools/equivalents/tr/) | Istanbul, Izmir, Mersin | EU REACH coverage availability confirmed during quotation | 1–2 MT LCL / 500 kg–5 MT Mixed FCL |
+| **Tiếng Việt** (`vi`) | [Open Hub](https://lanjingchemical.com/tools/equivalents/vi/) | Hai Phong, Cat Lai (Ho Chi Minh City) | C/O Form E (ACFTA preferential import tariff certificate) | 1–2 MT LCL / 500 kg–5 MT Mixed FCL |
+| **Русский** (`ru`) | [Open Hub](https://lanjingchemical.com/tools/equivalents/ru/) | FOB Qingdao, Khorgos / Alashankou / Kashgar designated cargo consolidation warehouses, Road & rail delivery to Tashkent and Almaty | Shipped-batch COA with critical pre-shipment checks (e.g., AO-168 Free 2,4-DTBP <= 0.20%) | 1–2 MT LCL / 500 kg–5 MT Mixed FCL |
+| **Español** (`es`) | [Open Hub](https://lanjingchemical.com/tools/equivalents/es/) | Valencia, Veracruz, Callao, Buenos Aires | EU REACH coverage confirmed during quotation (Spain/EU shipments) | 1–2 MT LCL / 500 kg–5 MT Mixed FCL |
+| **Bahasa Indonesia** (`id`) | [Open Hub](https://lanjingchemical.com/tools/equivalents/id/) | Tanjung Priok (Jakarta), Tanjung Perak (Surabaya) | SKA / C/O Form E (ACFTA preferential import tariff certificate) | 1–2 MT LCL / 500 kg–5 MT Mixed FCL |
+| **ภาษาไทย** (`th`) | [Open Hub](https://lanjingchemical.com/tools/equivalents/th/) | Laem Chabang, Bangkok Port (PAT) | C/O Form E (ACFTA preferential import tariff certificate) | 1–2 MT LCL / 500 kg–5 MT Mixed FCL |
+| **Português (BR)** (`pt`) | [Open Hub](https://lanjingchemical.com/tools/equivalents/pt/) | Santos, Itajaí, Paranaguá | Complete homologation & customs dossier (English TDS, GHS SDS, batch-traceable COA) | 1–2 MT LCL / 500 kg–5 MT Mixed FCL |
+
 ## Files in This Repository
-- `data/polymer-additives-crossref.json` — Machine-readable JSON dataset (grades, CAS, TDS links, regulatory tracks, playbooks)
+- `data/polymer-additives-crossref.json` — Machine-readable JSON dataset (grades, CAS, TDS links, regulatory tracks, playbooks, and 7 regional trade hubs)
 - `data/polymer-additives-crossref.csv` — Spreadsheet/ERP-ready CSV cross-reference table
 - `docs/eu-uv328-dbdpe-alternatives.md` — Summary of EU POPs `(EU) 2025/843`, export rules `(EU) 2026/1278`, and ECHA REACH SVHC DBDPE screening candidates
 - `docs/formulation-playbooks.md` — 14 polymer stabilization and flame-retardant synergy playbooks
@@ -61,7 +73,7 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https
 | [UV-3039](https://lanjingchemical.com/products/uv-absorbers/uv-3039/) | UV Absorbers | `6197-30-4` | Uvinul 3039 type, Octocrylene | [PDF](https://lanjingchemical.com/tds.php?grade=UV-3039&mode=view) |
 | [UV-1084](https://lanjingchemical.com/products/uv-absorbers/uv-1084/) | UV Absorbers | `14516-71-3` | Cyasorb UV-1084 type, Songsorb 1084 type | [PDF](https://lanjingchemical.com/tds.php?grade=UV-1084&mode=view) |
 | [UV-P](https://lanjingchemical.com/products/uv-absorbers/uv-p/) | UV Absorbers | `2440-22-4` | Tinuvin P type, Songsorb 1000 type | [PDF](https://lanjingchemical.com/tds.php?grade=UV-P&mode=view) |
-| [UV-1577](https://lanjingchemical.com/products/uv-absorbers/uv-1577/) | UV Absorbers | `147315-50-2` | Tinuvin 1577 type, Cyasorb UV-1164 alternative | On request |
+| [UV-1577](https://lanjingchemical.com/products/uv-absorbers/uv-1577/) | UV Absorbers | `147315-50-2` | Tinuvin 1577 type, Cyasorb UV-1164 alternative | [PDF](https://lanjingchemical.com/tds.php?grade=UV-1577&mode=view) |
 | [UV-1130](https://lanjingchemical.com/products/uv-absorbers/uv-1130/) | UV Absorbers | `104810-48-2; 104810-47-1; 25322-68-3` | Tinuvin 1130 type, Songsorb CS 1130 type | On request |
 | [UV-2908](https://lanjingchemical.com/products/uv-absorbers/uv-2908/) | UV Absorbers | `67845-93-6` | Cyasorb UV-2908 type, Chiguard 2908 type | [PDF](https://lanjingchemical.com/tds.php?grade=UV-2908&mode=view) |
 | [HALS-770](https://lanjingchemical.com/products/hals/hals-770/) | HALS & NOR-HALS | `52829-07-9` | Tinuvin 770 type, Songlight 7700 type | [PDF](https://lanjingchemical.com/tds.php?grade=HALS-770&mode=view) |
@@ -71,7 +83,7 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https
 | [HALS-292](https://lanjingchemical.com/products/hals/hals-292/) | HALS & NOR-HALS | `41556-26-7, 82919-37-7` | Tinuvin 292 type, Songlight 2920 type | [PDF](https://lanjingchemical.com/tds.php?grade=HALS-292&mode=view) |
 | [HALS-783](https://lanjingchemical.com/products/hals/hals-783/) | HALS & NOR-HALS | `65447-77-0; 70624-18-9 / 71878-19-8` | Tinuvin 783 type, Songlight 7830 type | [PDF](https://lanjingchemical.com/tds.php?grade=HALS-783&mode=view) |
 | [HALS-2020](https://lanjingchemical.com/products/hals/hals-2020/) | HALS & NOR-HALS | `192268-64-7` | Chimassorb 2020 type, Songlight 2020 type | [PDF](https://lanjingchemical.com/tds.php?grade=HALS-2020&mode=view) |
-| [HALS-123](https://lanjingchemical.com/products/hals/hals-123/) | HALS & NOR-HALS | `129757-67-1` | Tinuvin 123 type, NOR-HALS 123 | On request |
+| [HALS-123](https://lanjingchemical.com/products/hals/hals-123/) | HALS & NOR-HALS | `129757-67-1` | Tinuvin 123 type, NOR-HALS 123 | [PDF](https://lanjingchemical.com/tds.php?grade=HALS-123&mode=view) |
 | [HALS-3529](https://lanjingchemical.com/products/hals/hals-3529/) | HALS & NOR-HALS | `193098-40-7` | Cyasorb UV-3529 type, UV-3529 | [PDF](https://lanjingchemical.com/tds.php?grade=HALS-3529&mode=view) |
 | [DBDPE](https://lanjingchemical.com/products/flame-retardants/dbdpe/) | Flame Retardants | `84852-53-9` | Saytex 8010 type, FR-1410 type | [PDF](https://lanjingchemical.com/tds.php?grade=DBDPE&mode=view) |
 | [FR-245](https://lanjingchemical.com/products/flame-retardants/fr-245/) | Flame Retardants | `25713-60-4` | FR-245, Tris(tribromophenyl) cyanurate | [PDF](https://lanjingchemical.com/tds.php?grade=FR-245&mode=view) |
