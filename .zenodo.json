@@ -1,0 +1,42 @@
+{
+  "title": "Polymer Additives Brand-to-CAS Cross-Reference, Incoming COA Checkpoints & EU UV-328 / Halogen-Free Alternatives Dataset",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Qingdao Lanjing Chemical Co., Ltd",
+      "affiliation": "Qingdao Lanjing Chemical Co., Ltd (lanjingchemical.com)"
+    }
+  ],
+  "description": "Open-access machine-readable engineering dataset covering 60 verified core industrial polymer additive grades plus 28 extended commercial catalog grades (88 total unique grades across antioxidants, UV absorbers, HALS/NOR-HALS, brominated and halogen-free flame retardants, nucleating/clarifying agents, optical brighteners, heat stabilizers, and rubber additives), 51 open-access English TDS PDFs, CAS registry numbers, market reference trade-name equivalents, incoming batch COA quality red-lines, 21 EU UV-328 & DBDPE regulatory transition candidates, 14 multi-component formulation playbooks, and 7 regional multilingual export trade hubs. Maintained by Qingdao Lanjing Chemical Co., Ltd (https://lanjingchemical.com/tools/).",
+  "keywords": [
+    "polymer additives",
+    "CAS number cross-reference",
+    "antioxidants",
+    "UV absorbers",
+    "HALS",
+    "NOR-HALS",
+    "halogen-free flame retardants",
+    "EU UV-328 replacement",
+    "plastics compounding",
+    "Qingdao Lanjing Chemical"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://lanjingchemical.com/tools/grade-cross-reference/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://lanjingchemical.com/static/data/polymer-additives-crossref.json",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/lanjingchemical/polymer-additives-cas-crossref",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}

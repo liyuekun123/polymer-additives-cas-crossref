@@ -1,6 +1,6 @@
 # Polymer Additives CAS Cross-Reference & Regulatory Alternatives Dataset
 
-Open-access structured reference dataset covering **60 polymer additive grades** (51 with direct English TDS PDF links), **21 EU UV-328 / DBDPE / halogen-free screening candidates**, **14 synergistic formulation playbooks**, and **7 regional multilingual export hubs** (TR, VI, RU, ES, ID, TH, PT).
+Open-access structured reference dataset covering **60 verified core polymer additive grades** plus **28 extended commercial catalog grades** (**88 total unique grades**, 51 with direct English TDS PDF links), **21 EU UV-328 / DBDPE / halogen-free screening candidates**, **14 synergistic formulation playbooks**, and **7 regional multilingual export hubs** (TR, VI, RU, ES, ID, TH, PT).
 
 Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https://lanjingchemical.com/)).
 
@@ -44,8 +44,10 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https
 | **Português (BR)** (`pt`) | [Open Hub](https://lanjingchemical.com/tools/equivalents/pt/) | Santos, Itajaí, Paranaguá | Complete homologation & customs dossier (English TDS, GHS SDS, batch-traceable COA) | 1–2 MT LCL / 500 kg–5 MT Mixed FCL |
 
 ## Files in This Repository
-- `data/polymer-additives-crossref.json` — Machine-readable JSON dataset (grades, CAS, TDS links, regulatory tracks, playbooks, and 7 regional trade hubs)
-- `data/polymer-additives-crossref.csv` — Spreadsheet/ERP-ready CSV cross-reference table
+- `data/polymer-additives-crossref.json` — Machine-readable JSON dataset (60 core verified grades, extended catalog grades, CAS, TDS links, regulatory tracks, playbooks, and 7 regional trade hubs)
+- `data/polymer-additives-crossref.csv` — Spreadsheet/ERP-ready CSV cross-reference table (verified core grades)
+- `data/extended-catalog-grades.csv` — Extended commercial catalog grades CSV (CAS, market references, typical resins, and incoming COA checkpoints)
+- `.zenodo.json` — Zenodo open-science archival metadata for automated GitHub release DOI minting
 - `docs/eu-uv328-dbdpe-alternatives.md` — Summary of EU POPs `(EU) 2025/843`, export rules `(EU) 2026/1278`, and ECHA REACH SVHC DBDPE screening candidates
 - `docs/formulation-playbooks.md` — 14 polymer stabilization and flame-retardant synergy playbooks
 

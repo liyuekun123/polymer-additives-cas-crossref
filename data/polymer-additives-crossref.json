@@ -165,6 +165,8 @@
   ],
   "counts": {
     "verified_grades": 60,
+    "extended_catalog_grades": 28,
+    "total_catalog_grades": 88,
     "published_english_tds": 51,
     "regulatory_candidates": 21,
     "formulation_playbooks": 14,
@@ -2043,6 +2045,675 @@
       "technical_guide_url": null
     }
   ],
+  "extended_catalog_grades": [
+    {
+      "grade": "AO-1135",
+      "cas": "125643-61-0",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Liquid hindered phenolic antioxidant (C7–C9 branched alkyl 3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionate)",
+      "market_references": [
+        "Irganox 1135",
+        "Songnox 1135"
+      ],
+      "typical_resins": [
+        "Flexible & rigid PUR foams",
+        "PVC",
+        "ABS",
+        "PE",
+        "Elastomers",
+        "Synthetic fibers",
+        "Lubricants & waxes"
+      ],
+      "coa_checkpoints": "Assay (HPLC), liquid color (APHA), clarity, acid value, viscosity & moisture verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-1135/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "AO-2246",
+      "cas": "119-47-1",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Non-staining bisphenolic antioxidant (2,2'-Methylenebis(6-tert-butyl-4-methylphenol))",
+      "market_references": [
+        "Lowinox 22M46",
+        "Vulkanox BKF"
+      ],
+      "typical_resins": [
+        "Natural & synthetic rubbers",
+        "Latexes",
+        "ABS",
+        "Polyolefins",
+        "Hot-melt adhesives"
+      ],
+      "coa_checkpoints": "Melting point (≥125 °C), assay, volatiles, ash content & white powder color verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-2246/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "AO-245",
+      "cas": "36443-68-2",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Hindered phenolic antioxidant (Triethylene glycol bis(3-tert-butyl-4-hydroxy-5-methylphenyl)propionate)",
+      "market_references": [
+        "Irganox 245",
+        "Songnox 2450"
+      ],
+      "typical_resins": [
+        "HIPS",
+        "ABS",
+        "MBS",
+        "POM",
+        "PA",
+        "PVC",
+        "Styrenic copolymers"
+      ],
+      "coa_checkpoints": "Melting range (76–79 °C), assay (≥98%), transmittance (425/500 nm), volatiles & ash verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-245/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "AO-264",
+      "cas": "128-37-0",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Butylated hydroxytoluene (BHT, 2,6-di-tert-butyl-4-methylphenol)",
+      "market_references": [
+        "Ionol CP",
+        "BHT Industrial Grade"
+      ],
+      "typical_resins": [
+        "PE",
+        "PP",
+        "PS",
+        "PUR foams",
+        "Synthetic rubbers",
+        "Industrial oils & waxes"
+      ],
+      "coa_checkpoints": "Purity (GC ≥99.5%), melting point (≥69.0 °C), moisture, free cresol & APHA color verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-264/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "AO-300",
+      "cas": "96-69-5",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Thiobisphenol antioxidant (4,4'-Thiobis(6-tert-butyl-m-cresol))",
+      "market_references": [
+        "Santonox R",
+        "Lowinox TBM-6"
+      ],
+      "typical_resins": [
+        "XLPE wire & cable",
+        "HDPE",
+        "LDPE",
+        "Carbon-black filled polyolefins",
+        "Synthetic rubbers"
+      ],
+      "coa_checkpoints": "Melting point (≥158 °C), assay, volatiles, ash content & crystalline powder appearance verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-300/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "AO-565",
+      "cas": "991-84-4",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Multifunctional hindered phenolic / thioether elastomer antioxidant (2,6-Di-tert-butyl-4-(4,6-bis(octylthio)-1,3,5-triazin-2-ylamino)phenol)",
+      "market_references": [
+        "Irganox 565",
+        "Songnox 5650"
+      ],
+      "typical_resins": [
+        "Unsaturated elastomers (BR, SBR, SBS, SIS, NBR, IR)",
+        "Hot-melt & solvent adhesives"
+      ],
+      "coa_checkpoints": "Melting range (91–96 °C), assay (≥98%), transmittance (425/500 nm), volatiles & ash verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-565/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "AO-616",
+      "cas": "68610-51-5",
+      "family_slug": "antioxidants",
+      "family_label": "Antioxidants",
+      "chemistry_class": "Polymeric hindered phenolic antioxidant (butylated reaction product of p-cresol and dicyclopentadiene)",
+      "market_references": [
+        "Wingstay L",
+        "Lowinox CPL"
+      ],
+      "typical_resins": [
+        "ABS",
+        "NR",
+        "SBR",
+        "BR",
+        "IR",
+        "NBR",
+        "SBS",
+        "SIS",
+        "Latexes"
+      ],
+      "coa_checkpoints": "Softening point (≥105 °C), volatiles, ash content & non-discoloring white powder appearance verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/antioxidants/ao-616/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "BC-52",
+      "cas": "94334-64-2",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Phenoxy-terminated brominated carbonate oligomer flame retardant",
+      "market_references": [
+        "Great Lakes BC-52"
+      ],
+      "typical_resins": [
+        "PC",
+        "PBT",
+        "PET",
+        "PC/ABS",
+        "ABS",
+        "Engineering thermoplastics"
+      ],
+      "coa_checkpoints": "Bromine content (~52%), softening point, yellowness index, volatiles & TGA thermal stability verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/bc-52/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "BEO",
+      "cas": "68928-70-1",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Brominated epoxy oligomer (BEO) polymeric flame retardant",
+      "market_references": [
+        "F-2016 / F-2100 type brominated epoxy oligomer"
+      ],
+      "typical_resins": [
+        "ABS",
+        "HIPS",
+        "PBT",
+        "PA",
+        "Epoxy laminates & adhesives"
+      ],
+      "coa_checkpoints": "Bromine content (≥52%), softening point, epoxy equivalent weight, volatiles & color verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/beo/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "DOPO",
+      "cas": "35948-25-5",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Reactive halogen-free organophosphorus intermediate (9,10-Dihydro-9-oxa-10-phosphaphenanthrene-10-oxide)",
+      "market_references": [
+        "Sanko HCA",
+        "DOPO"
+      ],
+      "typical_resins": [
+        "Halogen-free epoxy CCL laminates",
+        "PET fibers",
+        "PUR foams",
+        "PA",
+        "Reactive FR synthesis"
+      ],
+      "coa_checkpoints": "Purity (HPLC ≥99%), phosphorus content (~14.2%), melting range (116–120 °C), acid value & chloride content verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/dopo/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "FR-1025",
+      "cas": "59447-57-3",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Polymeric brominated flame retardant (Poly(pentabromobenzyl acrylate), PBB-PA)",
+      "market_references": [
+        "ICL FR-1025"
+      ],
+      "typical_resins": [
+        "GF-PA6",
+        "GF-PA66",
+        "PBT",
+        "PET",
+        "ABS",
+        "Non-blooming engineering plastics"
+      ],
+      "coa_checkpoints": "Bromine content (~70%), softening point, volatiles, free bromine & TGA onset verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/fr-1025/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "FR-2025",
+      "cas": "148993-99-1",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Polymeric brominated flame retardant for high-temperature engineering plastics",
+      "market_references": [
+        "Firemaster PBS-64HW / Poly-dibromostyrene type"
+      ],
+      "typical_resins": [
+        "GF-PA6",
+        "GF-PA66",
+        "PBT",
+        "PET",
+        "High-temperature engineering resins"
+      ],
+      "coa_checkpoints": "Bromine content, TGA thermal decomposition onset, volatiles, color & particle form verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/fr-2025/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "KSS",
+      "cas": "63316-43-8",
+      "family_slug": "flame-retardants",
+      "family_label": "Flame Retardants",
+      "chemistry_class": "Halogen-free polycarbonate flame retardant (Potassium diphenylsulfone-3-sulfonate)",
+      "market_references": [
+        "KSS-FR"
+      ],
+      "typical_resins": [
+        "Transparent & opaque Polycarbonate (PC)",
+        "PC/ABS alloys"
+      ],
+      "coa_checkpoints": "Assay (≥98%), moisture (≤0.5%), pH, chloride & heavy-metal/iron limits verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/flame-retardants/kss/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "HALS-3346",
+      "cas": "82451-48-7",
+      "family_slug": "hals",
+      "family_label": "HALS & NOR-HALS",
+      "chemistry_class": "High-molecular-weight oligomeric hindered amine light stabilizer (HALS)",
+      "market_references": [
+        "Cyasorb UV-3346"
+      ],
+      "typical_resins": [
+        "PP",
+        "HDPE",
+        "LDPE",
+        "LLDPE",
+        "EVA",
+        "TPO",
+        "Outdoor polyolefin moldings & films"
+      ],
+      "coa_checkpoints": "Softening range (110–130 °C), volatiles (≤1.0%), transmittance (425/500 nm) & ash verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/hals/hals-3346/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "HALS-4050",
+      "cas": "124172-53-8",
+      "family_slug": "hals",
+      "family_label": "HALS & NOR-HALS",
+      "chemistry_class": "Monomeric hindered amine light stabilizer (HALS)",
+      "market_references": [
+        "Uvinul 4050 H"
+      ],
+      "typical_resins": [
+        "PP",
+        "PE",
+        "ABS",
+        "PA",
+        "PUR",
+        "Automotive interior & thick-section moldings"
+      ],
+      "coa_checkpoints": "Melting range (155–160 °C), assay (≥98%), volatiles & transmittance (425/500 nm) verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/hals/hals-4050/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "Inhibitor-701",
+      "cas": "2226-96-2",
+      "family_slug": "hals",
+      "family_label": "HALS & NOR-HALS",
+      "chemistry_class": "Free-radical polymerization inhibitor (4-Hydroxy-TEMPO, 4-Hydroxy-2,2,6,6-tetramethylpiperidine-1-oxyl)",
+      "market_references": [
+        "4-Hydroxy-TEMPO",
+        "ZJ-701"
+      ],
+      "typical_resins": [
+        "Acrylic acid",
+        "Acrylates & methacrylates",
+        "Styrene",
+        "Unsaturated polyesters",
+        "Vinyl monomers"
+      ],
+      "coa_checkpoints": "Assay (≥99%), melting range (69–73 °C), moisture (≤0.5%) & orange crystalline appearance verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/hals/inhibitor-701/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "SEED",
+      "cas": "42774-15-2",
+      "family_slug": "hals",
+      "family_label": "HALS & NOR-HALS",
+      "chemistry_class": "Polyamide multifunctional light & thermal stabilizer (N,N'-Bis(2,2,6,6-tetramethyl-4-piperidinyl)-1,3-benzenedicarboxamide)",
+      "market_references": [
+        "Nylostab S-EED"
+      ],
+      "typical_resins": [
+        "PA6 & PA66 fibers",
+        "Carpets & automotive textiles",
+        "Engineering polyamide moldings"
+      ],
+      "coa_checkpoints": "Melting point (≥268 °C), assay (≥98%), volatiles, color & particle size verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/hals/seed/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "6PPD",
+      "cas": "793-24-8",
+      "family_slug": "rubber-additives",
+      "family_label": "Rubber Additives",
+      "chemistry_class": "p-Phenylenediamine antiozonant & antioxidant (N-(1,3-Dimethylbutyl)-N'-phenyl-p-phenylenediamine)",
+      "market_references": [
+        "Santoflex 6PPD",
+        "Vulkanox 4020"
+      ],
+      "typical_resins": [
+        "NR",
+        "SBR",
+        "BR tires",
+        "Conveyor belts",
+        "Hoses & dynamic mechanical rubber goods"
+      ],
+      "coa_checkpoints": "Purity (GC ≥98%), crystallizing point (≥45 °C), ash, heating loss & pastille form verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/rubber-additives/6ppd/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "PCTP",
+      "cas": "133-49-3",
+      "family_slug": "rubber-additives",
+      "family_label": "Rubber Additives",
+      "chemistry_class": "Chemical rubber peptizer (Pentachlorothiophenol)",
+      "market_references": [
+        "Renacit 7 / Pepton type peptizer"
+      ],
+      "typical_resins": [
+        "Natural rubber (NR) & synthetic diene rubber (SBR, IR) mastication"
+      ],
+      "coa_checkpoints": "Assay, melting point, heating loss, ash content & fine powder dispersion verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/rubber-additives/pctp/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "RD",
+      "cas": "26780-96-1",
+      "family_slug": "rubber-additives",
+      "family_label": "Rubber Additives",
+      "chemistry_class": "Quinoline rubber antioxidant (Polymerized 2,2,4-trimethyl-1,2-dihydroquinoline, TMQ)",
+      "market_references": [
+        "Vulkanox HS",
+        "Flectol TMQ"
+      ],
+      "typical_resins": [
+        "NR",
+        "SBR",
+        "BR",
+        "NBR",
+        "EPDM tires",
+        "Cables, seals & general rubber goods"
+      ],
+      "coa_checkpoints": "Softening point (80–95 °C), dimer/trimer oligomer ratio, heating loss, ash & pastille form verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/rubber-additives/rd/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "ZMBT",
+      "cas": "155-04-4",
+      "family_slug": "rubber-additives",
+      "family_label": "Rubber Additives",
+      "chemistry_class": "Secondary thiazole vulcanization accelerator (Zinc 2-mercaptobenzothiazole)",
+      "market_references": [
+        "Vulkacit ZM",
+        "Perkacit ZMBT"
+      ],
+      "typical_resins": [
+        "NR",
+        "SBR",
+        "EPDM",
+        "Latexes",
+        "Dipped goods & vulcanized rubber compounds"
+      ],
+      "coa_checkpoints": "Zinc content, melting point, heating loss, sieve residue (325 mesh) & powder/oiled form verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/rubber-additives/zmbt/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "UV-1164",
+      "cas": "2725-22-6",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Hydroxyphenyl triazine (HPT) high-performance UV absorber",
+      "market_references": [
+        "Cyasorb UV-1164"
+      ],
+      "typical_resins": [
+        "PC",
+        "PET",
+        "PBT",
+        "PA",
+        "POM",
+        "PE",
+        "ABS",
+        "High-temperature engineering plastics"
+      ],
+      "coa_checkpoints": "Assay (≥98%), melting range (88–92 °C), volatiles, transmittance (460/500 nm) & ash verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-1164/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "UV-3030",
+      "cas": "178671-58-4",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "High-molecular-weight non-yellowing cyanoacrylate UV absorber",
+      "market_references": [
+        "Uvinul 3030"
+      ],
+      "typical_resins": [
+        "PC",
+        "PET",
+        "PA",
+        "PMMA",
+        "Industrial & automotive clear coatings"
+      ],
+      "coa_checkpoints": "Assay (≥98%), melting range (175–181 °C), volatiles, transmittance (425/500 nm) & color verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-3030/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "UV-3035",
+      "cas": "5232-99-5",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Non-yellowing cyanoacrylate UV absorber (Etocrilene, ethyl 2-cyano-3,3-diphenylacrylate)",
+      "market_references": [
+        "Uvinul 3035"
+      ],
+      "typical_resins": [
+        "PS",
+        "PC",
+        "PVC",
+        "PMMA",
+        "Styrenic copolymers",
+        "Coatings"
+      ],
+      "coa_checkpoints": "Assay (≥98%), melting range (95–97 °C), volatiles & transmittance (425/500 nm) verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-3035/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "UV-360",
+      "cas": "103597-45-1",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Very-low-volatility dimeric benzotriazole UV absorber",
+      "market_references": [
+        "Tinuvin 360",
+        "Eversorb 78"
+      ],
+      "typical_resins": [
+        "PC",
+        "PPE",
+        "PA",
+        "POM",
+        "PMMA",
+        "PET",
+        "High-temperature thin-film extrusion"
+      ],
+      "coa_checkpoints": "Assay (≥98%), melting range (195–198 °C), volatiles (≤0.5%), transmittance & ash verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-360/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "UV-3638",
+      "cas": "18600-59-4",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Benzoxazinone high-temperature UV absorber (2,2'-(1,4-Phenylene)bis(4H-3,1-benzoxazin-4-one))",
+      "market_references": [
+        "Cyasorb UV-3638"
+      ],
+      "typical_resins": [
+        "PET packaging & fibers",
+        "PC sheets & lenses",
+        "PBT",
+        "PA",
+        "High-heat engineering plastics"
+      ],
+      "coa_checkpoints": "Assay (≥98%), melting range (310–315 °C), volatiles, transmittance & ultra-low-color appearance verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-3638/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "UV-571",
+      "cas": "125304-04-3",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "Liquid benzotriazole UV absorber (2-(2H-Benzotriazol-2-yl)-6-dodecyl-4-methylphenol)",
+      "market_references": [
+        "Tinuvin 571"
+      ],
+      "typical_resins": [
+        "PUR",
+        "PVC",
+        "PVB",
+        "PMMA",
+        "PA",
+        "PET",
+        "PP",
+        "Adhesives & liquid coatings"
+      ],
+      "coa_checkpoints": "Assay (≥97%), liquid clarity & color (Gardner), volatiles & transmittance verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-571/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    },
+    {
+      "grade": "UV-928",
+      "cas": "73936-91-1",
+      "family_slug": "uv-absorbers",
+      "family_label": "UV Absorbers",
+      "chemistry_class": "High-solubility, red-shifted benzotriazole UV absorber",
+      "market_references": [
+        "Tinuvin 928"
+      ],
+      "typical_resins": [
+        "Automotive & industrial coatings",
+        "Powder coatings",
+        "Wood coatings & clearcoats"
+      ],
+      "coa_checkpoints": "Assay (≥98%), melting range (109–113 °C), volatiles, transmittance (460/500 nm) & solubility verified on pre-shipment batch COA",
+      "product_url": "https://lanjingchemical.com/products/uv-absorbers/uv-928/",
+      "tds_available": false,
+      "tds_view_url": null,
+      "tds_download_url": null,
+      "technical_guide_url": null
+    }
+  ],
   "regulatory_tracks": [
     {
       "id": "uv-328",
@@ -2329,7 +3000,7 @@
       "label": "Halogen-Free & Low-Smoke Transition",
       "badge": "E&E / Cable / Eco-RSL",
       "summary": "For customer Restricted Substances Lists (RSL), IEC halogen-free E&E parts, or low-smoke cable compounds, formulators screen phosphorus-, nitrogen-, and tin-based non-halogen flame retardants and synergists matched to processing temperature and UL 94 / GWIT targets.",
-      "guide_url": "https://lanjingchemical.com/insights/dmdpb-flame-retardant-synergist-guide/",
+      "guide_url": "https://lanjingchemical.com/insights/halogen-free-flame-retardants-adp-app-mca-mpp-guide/",
       "official_references": [
         {
           "label": "ECHA — Chemical substance information portal",
@@ -2886,7 +3557,7 @@
         "AO-1098"
       ],
       "trial_checks": "Confirm thorough resin/FR drying before extrusion, UL 94 V-0 at target thickness, GWIT/CTI values and screw corrosion/dispersion behavior.",
-      "guide_url": "https://lanjingchemical.com/insights/uv-328-and-dbdpe-regulatory-transition-guide/"
+      "guide_url": "https://lanjingchemical.com/insights/halogen-free-flame-retardants-adp-app-mca-mpp-guide/"
     },
     {
       "id": "pc-abs-halogen-free",
@@ -2926,7 +3597,7 @@
         "AO-168"
       ],
       "trial_checks": "Evaluate HDT retention, hydrolytic aging (juicing/plate-out), acid value on BDP COA, and UL 94 anti-dripping synergy (e.g., PTFE dosage).",
-      "guide_url": null
+      "guide_url": "https://lanjingchemical.com/insights/halogen-free-flame-retardants-adp-app-mca-mpp-guide/"
     },
     {
       "id": "pvc-cable-low-smoke",
