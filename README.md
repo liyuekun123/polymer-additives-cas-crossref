@@ -4,6 +4,8 @@ Open-access structured reference dataset covering **60 verified core polymer add
 
 Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https://lanjingchemical.com/)).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25631425.svg)](https://doi.org/10.5281/zenodo.25631425)
+
 ## Interactive Online Tools & AI Reference Endpoints (Free, No Login)
 - [Brand-to-CAS Cross-Reference Lookup](https://lanjingchemical.com/tools/grade-cross-reference/)
 - [EU UV-328 & DBDPE Regulatory Transition Screener](https://lanjingchemical.com/tools/regulatory-screener/)
@@ -120,6 +122,9 @@ Maintained by **Qingdao Lanjing Chemical Co., Ltd** ([lanjingchemical.com](https
 Commercial trade names (e.g., Irganox, Irgafos, Tinuvin, Chimassorb, Songnox, Saytex, Exolit, Melapur, Millad, Uvitex) are trademarks of their respective owners and are listed strictly for technical CAS cross-reference lookup. Always verify grade-specific TDS/COA and conduct controlled compound trials.
 
 For European inquiries, EU REACH coverage availability is confirmed during quotation; specific manufacturer, Only Representative (OR) and registration details are supplied as qualification or orders progress.
+
+## Citation
+Qingdao Lanjing Chemical Co., Ltd (2026). *Polymer Additives Brand-to-CAS Cross-Reference, Incoming COA Checkpoints & EU UV-328 / Halogen-Free Alternatives Dataset* (v2026.12.2) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25631425
 
 ## License
 Dataset published under Creative Commons Attribution 4.0 International (CC-BY-4.0). Attribution: Qingdao Lanjing Chemical Co., Ltd (https://lanjingchemical.com/tools/).

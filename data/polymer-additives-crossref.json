@@ -31,6 +31,8 @@
     "official_corporate_video": "https://www.youtube.com/watch?v=nYTmT0XoSQc",
     "open_dataset_repo": "https://github.com/liyuekun123/polymer-additives-cas-crossref",
     "huggingface_dataset": "https://huggingface.co/datasets/lanjingchemical/polymer-additives-cas-crossref",
+    "zenodo_doi": "10.5281/zenodo.25631425",
+    "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25631425",
     "eu_reach_note": "For European inquiries, EU REACH coverage availability is confirmed during quotation; specific manufacturer, Only Representative (OR) and registration details are supplied as qualification or orders progress.",
     "non_eu_reach_grades": []
   },
